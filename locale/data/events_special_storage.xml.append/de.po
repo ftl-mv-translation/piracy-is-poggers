@@ -1,15 +1,15 @@
 #
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2025-06-05 07:49+0000\n"
-"Last-Translator: Anonymous <noreply@weblate.org>\n"
+"PO-Revision-Date: 2026-12-07 16:18+0000\n"
+"Last-Translator: Weblate Admin <arb@hyperq.be>\n"
 "Language-Team: German <https://weblate.hyperq.be/projects/piracy-is-poggers/dataevents_special_storagexmlappend/de/>\n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.11.4\n"
+"X-Generator: Weblate 2026.12.1\n"
 
 #: src-en/data/events_special_storage.xml.append:392
 msgid ""
@@ -36,6 +36,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:405
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//mod:findName[@name=\"STORAGE_CHECK_BUTTON\"]/mod-"
 "append:choice[1]/event/choice[1]/event/choice[@req=\"loc_merc_transmitter_use\""
@@ -43,6 +44,7 @@ msgid ""
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_storage.xml.append:409
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//mod:findName[@name=\"STORAGE_CHECK_BUTTON\"]/mod-"
 "append:choice[1]/event/choice[1]/event/choice[@req=\"loc_merc_transmitter_use\""
@@ -62,6 +64,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:424
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//mod:findName[@name=\"STORAGE_CHECK_BUTTON\"]/mod-"
 "append:choice[1]/event/choice[2]/event/choice[@req=\"loc_merc_transmitter_use\""
@@ -69,6 +72,7 @@ msgid ""
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_storage.xml.append:428
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//mod:findName[@name=\"STORAGE_CHECK_BUTTON\"]/mod-"
 "append:choice[1]/event/choice[2]/event/choice[@req=\"loc_merc_transmitter_use\""
@@ -76,6 +80,7 @@ msgid ""
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_storage.xml.append:434
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//mod:findName[@name=\"STORAGE_CHECK_BUTTON\"]/mod-"
 "append:choice[1]/event/choice[3]/text"
@@ -598,6 +603,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:814
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//mod:findName[@name=\"COMBAT_CHECK_REAL\"]/mod:findWithChildLike[1]/mod:selector"
 msgstr "Nichts tun."
@@ -608,6 +614,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:822
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//mod:findName[@name=\"COMBAT_CHECK_REAL\"]/mod:findWithChildLike[3]/mod:selector"
 msgstr "Nichts tun."
@@ -655,12 +662,14 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:856
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//mod:findName[@name=\"COMBAT_CHECK_REAL\"]/mod-"
 "append:choice[8]/text"
 msgstr "Nichts tun."
 
 #: src-en/data/events_special_storage.xml.append:860
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//mod:findName[@name=\"COMBAT_CHECK_REAL\"]/mod-"
 "append:choice[9]/text"
@@ -672,6 +681,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:933
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_RELOADER\"]/choice[@req=\"reactor\"]/text"
 msgstr "Ja"
@@ -682,11 +692,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:938
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_RELOADER\"]/choice[@req=\"reactor\"]/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_storage.xml.append:940
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_RELOADER\"]/choice[@req=\"reactor\"]/event/choice/event/text"
 msgstr "Du aktivierst das Kampfaugment."
@@ -697,6 +709,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:950
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_RELOADER\"]/choice[@req=\"reactor\"]/event/choice/event/choice/text"
 msgstr "Weiter zum Kampf!"
@@ -707,6 +720,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:962
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_RELOADER\"]/choice[@req=\"DEBUG_GENERATOR\"]/event/text"
 msgstr "Du aktivierst das Kampfaugment."
@@ -717,16 +731,19 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:972
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_RELOADER\"]/choice[@req=\"DEBUG_GENERATOR\"]/event/choice/text"
 msgstr "Weiter zum Kampf!"
 
 #: src-en/data/events_special_storage.xml.append:980
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_RELOADER\"]/choice[3]/text"
 msgstr "Mach dafür etwas anderes."
 
 #: src-en/data/events_special_storage.xml.append:984
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_RELOADER\"]/choice[4]/text"
 msgstr "Egal, Zeit zu kämpfen!"
@@ -752,6 +769,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1023
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_5\"]/choice[@req=\"weapons_enemy\"]/text"
 msgstr "Waffen."
@@ -762,6 +780,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1031
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_5\"]/choice[@req=\"weapons_enemy\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -772,11 +791,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1036
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_5\"]/choice[@req=\"weapons_enemy\"]/event/choice/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_storage.xml.append:1049
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_5\"]/choice[@req=\"shields_enemy\"]/text"
 msgstr "Schilde."
@@ -787,6 +808,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1057
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_5\"]/choice[@req=\"shields_enemy\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -797,11 +819,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1062
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_5\"]/choice[@req=\"shields_enemy\"]/event/choice/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_storage.xml.append:1070
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_5\"]/choice[@req=\"engines_enemy\"]/text"
 msgstr "Triebwerke."
@@ -812,6 +836,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1078
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_5\"]/choice[@req=\"engines_enemy\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -822,11 +847,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1083
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_5\"]/choice[@req=\"engines_enemy\"]/event/choice/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_storage.xml.append:1091
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_5\"]/choice[@req=\"piloting_enemy\"]/text"
 msgstr "Fliegen."
@@ -837,6 +864,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1099
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_5\"]/choice[@req=\"piloting_enemy\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -847,11 +875,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1104
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_5\"]/choice[@req=\"piloting_enemy\"]/event/choice/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_storage.xml.append:1112
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_5\"]/choice[@req=\"medbay_enemy\"]/text"
 msgstr "Medbay."
@@ -862,6 +892,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1120
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_5\"]/choice[@req=\"medbay_enemy\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -872,11 +903,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1125
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_5\"]/choice[@req=\"medbay_enemy\"]/event/choice/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_storage.xml.append:1133
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_5\"]/choice[@req=\"clonebay_enemy\"]/text"
 msgstr "Teleporter."
@@ -887,6 +920,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1141
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_5\"]/choice[@req=\"clonebay_enemy\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -897,11 +931,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1146
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_5\"]/choice[@req=\"clonebay_enemy\"]/event/choice/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_storage.xml.append:1154
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_5\"]/choice[@req=\"oxygen_enemy\"]/text"
 msgstr "Sauerstoff."
@@ -912,6 +948,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1162
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_5\"]/choice[@req=\"oxygen_enemy\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -922,6 +959,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1167
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_5\"]/choice[@req=\"oxygen_enemy\"]/event/choice/event/choice/text"
 msgstr "Fortfahren..."
@@ -937,6 +975,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1183
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_5\"]/choice[@req=\"drones_enemy\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -947,11 +986,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1188
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_5\"]/choice[@req=\"drones_enemy\"]/event/choice/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_storage.xml.append:1196
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_5\"]/choice[@req=\"cloaking_enemy\"]/text"
 msgstr "Tarnung."
@@ -962,6 +1003,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1204
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_5\"]/choice[@req=\"cloaking_enemy\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -972,11 +1014,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1209
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_5\"]/choice[@req=\"cloaking_enemy\"]/event/choice/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_storage.xml.append:1217
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_5\"]/choice[@req=\"teleporter_enemy\"]/text"
 msgstr "Teleporter."
@@ -987,6 +1031,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1225
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_5\"]/choice[@req=\"teleporter_enemy\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -997,6 +1042,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1230
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_5\"]/choice[@req=\"teleporter_enemy\"]/event/choice/event/choice/text"
 msgstr "Fortfahren..."
@@ -1012,6 +1058,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1246
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_5\"]/choice[@req=\"mind_enemy\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1022,6 +1069,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1251
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_5\"]/choice[@req=\"mind_enemy\"]/event/choice/event/choice/text"
 msgstr "Fortfahren..."
@@ -1037,6 +1085,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1267
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_5\"]/choice[@req=\"hacking_enemy\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1047,6 +1096,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1272
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_5\"]/choice[@req=\"hacking_enemy\"]/event/choice/event/choice/text"
 msgstr "Fortfahren..."
@@ -1062,6 +1112,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1288
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_5\"]/choice[@req=\"temporal_enemy\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1072,6 +1123,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1293
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_5\"]/choice[@req=\"temporal_enemy\"]/event/choice/event/choice/text"
 msgstr "Fortfahren..."
@@ -1087,6 +1139,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1309
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_5\"]/choice[@req=\"doors_enemy\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1097,11 +1150,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1314
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_5\"]/choice[@req=\"doors_enemy\"]/event/choice/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_storage.xml.append:1322
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_5\"]/choice[@req=\"sensors_enemy\"]/text"
 msgstr "Sensoren"
@@ -1112,6 +1167,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1330
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_5\"]/choice[@req=\"sensors_enemy\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1122,11 +1178,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1335
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_5\"]/choice[@req=\"sensors_enemy\"]/event/choice/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_storage.xml.append:1343
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_5\"]/choice[@req=\"battery_enemy\"]/text"
 msgstr "Hilfsbatterie"
@@ -1137,6 +1195,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1351
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_5\"]/choice[@req=\"battery_enemy\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1147,16 +1206,19 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1356
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_5\"]/choice[@req=\"battery_enemy\"]/event/choice/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_storage.xml.append:1364
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_5\"]/choice[17]/text"
 msgstr "Mach dafür etwas anderes."
 
 #: src-en/data/events_special_storage.xml.append:1368
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_5\"]/choice[18]/text"
 msgstr "Egal, Zeit zu kämpfen!"
@@ -1172,6 +1234,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1380
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_4\"]/choice[@req=\"weapons_enemy\"]/text"
 msgstr "Waffen."
@@ -1182,6 +1245,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1388
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_4\"]/choice[@req=\"weapons_enemy\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1192,11 +1256,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1393
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_4\"]/choice[@req=\"weapons_enemy\"]/event/choice/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_storage.xml.append:1401
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_4\"]/choice[@req=\"shields_enemy\"]/text"
 msgstr "Schilde."
@@ -1207,6 +1273,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1409
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_4\"]/choice[@req=\"shields_enemy\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1217,11 +1284,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1414
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_4\"]/choice[@req=\"shields_enemy\"]/event/choice/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_storage.xml.append:1422
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_4\"]/choice[@req=\"engines_enemy\"]/text"
 msgstr "Triebwerke."
@@ -1232,6 +1301,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1430
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_4\"]/choice[@req=\"engines_enemy\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1242,11 +1312,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1435
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_4\"]/choice[@req=\"engines_enemy\"]/event/choice/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_storage.xml.append:1443
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_4\"]/choice[@req=\"piloting_enemy\"]/text"
 msgstr "Fliegen."
@@ -1257,6 +1329,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1451
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_4\"]/choice[@req=\"piloting_enemy\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1267,11 +1340,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1456
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_4\"]/choice[@req=\"piloting_enemy\"]/event/choice/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_storage.xml.append:1464
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_4\"]/choice[@req=\"medbay_enemy\"]/text"
 msgstr "Medbay."
@@ -1282,6 +1357,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1472
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_4\"]/choice[@req=\"medbay_enemy\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1292,11 +1368,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1477
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_4\"]/choice[@req=\"medbay_enemy\"]/event/choice/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_storage.xml.append:1485
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_4\"]/choice[@req=\"clonebay_enemy\"]/text"
 msgstr "Teleporter."
@@ -1307,6 +1385,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1493
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_4\"]/choice[@req=\"clonebay_enemy\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1317,11 +1396,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1498
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_4\"]/choice[@req=\"clonebay_enemy\"]/event/choice/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_storage.xml.append:1506
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_4\"]/choice[@req=\"oxygen_enemy\"]/text"
 msgstr "Sauerstoff."
@@ -1332,6 +1413,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1514
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_4\"]/choice[@req=\"oxygen_enemy\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1342,6 +1424,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1519
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_4\"]/choice[@req=\"oxygen_enemy\"]/event/choice/event/choice/text"
 msgstr "Fortfahren..."
@@ -1357,6 +1440,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1535
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_4\"]/choice[@req=\"drones_enemy\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1367,11 +1451,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1540
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_4\"]/choice[@req=\"drones_enemy\"]/event/choice/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_storage.xml.append:1548
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_4\"]/choice[@req=\"cloaking_enemy\"]/text"
 msgstr "Tarnung."
@@ -1382,6 +1468,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1556
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_4\"]/choice[@req=\"cloaking_enemy\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1392,11 +1479,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1561
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_4\"]/choice[@req=\"cloaking_enemy\"]/event/choice/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_storage.xml.append:1569
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_4\"]/choice[@req=\"teleporter_enemy\"]/text"
 msgstr "Teleporter."
@@ -1407,6 +1496,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1577
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_4\"]/choice[@req=\"teleporter_enemy\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1417,6 +1507,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1582
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_4\"]/choice[@req=\"teleporter_enemy\"]/event/choice/event/choice/text"
 msgstr "Fortfahren..."
@@ -1432,6 +1523,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1598
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_4\"]/choice[@req=\"mind_enemy\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1442,6 +1534,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1603
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_4\"]/choice[@req=\"mind_enemy\"]/event/choice/event/choice/text"
 msgstr "Fortfahren..."
@@ -1457,6 +1550,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1619
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_4\"]/choice[@req=\"hacking_enemy\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1467,6 +1561,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1624
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_4\"]/choice[@req=\"hacking_enemy\"]/event/choice/event/choice/text"
 msgstr "Fortfahren..."
@@ -1482,6 +1577,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1640
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_4\"]/choice[@req=\"temporal_enemy\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1492,6 +1588,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1645
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_4\"]/choice[@req=\"temporal_enemy\"]/event/choice/event/choice/text"
 msgstr "Fortfahren..."
@@ -1507,6 +1604,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1661
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_4\"]/choice[@req=\"doors_enemy\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1517,11 +1615,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1666
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_4\"]/choice[@req=\"doors_enemy\"]/event/choice/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_storage.xml.append:1674
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_4\"]/choice[@req=\"sensors_enemy\"]/text"
 msgstr "Sensoren"
@@ -1532,6 +1632,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1682
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_4\"]/choice[@req=\"sensors_enemy\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1542,11 +1643,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1687
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_4\"]/choice[@req=\"sensors_enemy\"]/event/choice/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_storage.xml.append:1695
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_4\"]/choice[@req=\"battery_enemy\"]/text"
 msgstr "Hilfsbatterie"
@@ -1557,6 +1660,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1703
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_4\"]/choice[@req=\"battery_enemy\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1567,16 +1671,19 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1708
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_4\"]/choice[@req=\"battery_enemy\"]/event/choice/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_storage.xml.append:1716
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_4\"]/choice[17]/text"
 msgstr "Mach dafür etwas anderes."
 
 #: src-en/data/events_special_storage.xml.append:1720
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_4\"]/choice[18]/text"
 msgstr "Egal, Zeit zu kämpfen!"
@@ -1592,6 +1699,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1732
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_3\"]/choice[@req=\"weapons_enemy\"]/text"
 msgstr "Waffen."
@@ -1602,6 +1710,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1740
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_3\"]/choice[@req=\"weapons_enemy\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1612,11 +1721,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1745
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_3\"]/choice[@req=\"weapons_enemy\"]/event/choice/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_storage.xml.append:1753
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_3\"]/choice[@req=\"shields_enemy\"]/text"
 msgstr "Schilde."
@@ -1627,6 +1738,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1761
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_3\"]/choice[@req=\"shields_enemy\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1637,11 +1749,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1766
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_3\"]/choice[@req=\"shields_enemy\"]/event/choice/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_storage.xml.append:1774
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_3\"]/choice[@req=\"engines_enemy\"]/text"
 msgstr "Triebwerke."
@@ -1652,6 +1766,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1782
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_3\"]/choice[@req=\"engines_enemy\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1662,11 +1777,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1787
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_3\"]/choice[@req=\"engines_enemy\"]/event/choice/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_storage.xml.append:1795
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_3\"]/choice[@req=\"piloting_enemy\"]/text"
 msgstr "Fliegen."
@@ -1677,6 +1794,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1803
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_3\"]/choice[@req=\"piloting_enemy\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1687,11 +1805,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1808
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_3\"]/choice[@req=\"piloting_enemy\"]/event/choice/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_storage.xml.append:1816
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_3\"]/choice[@req=\"medbay_enemy\"]/text"
 msgstr "Medbay."
@@ -1702,6 +1822,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1824
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_3\"]/choice[@req=\"medbay_enemy\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1712,11 +1833,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1829
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_3\"]/choice[@req=\"medbay_enemy\"]/event/choice/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_storage.xml.append:1837
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_3\"]/choice[@req=\"clonebay_enemy\"]/text"
 msgstr "Teleporter."
@@ -1727,6 +1850,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1845
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_3\"]/choice[@req=\"clonebay_enemy\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1737,11 +1861,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1850
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_3\"]/choice[@req=\"clonebay_enemy\"]/event/choice/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_storage.xml.append:1858
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_3\"]/choice[@req=\"oxygen_enemy\"]/text"
 msgstr "Sauerstoff."
@@ -1752,6 +1878,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1866
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_3\"]/choice[@req=\"oxygen_enemy\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1762,6 +1889,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1871
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_3\"]/choice[@req=\"oxygen_enemy\"]/event/choice/event/choice/text"
 msgstr "Fortfahren..."
@@ -1777,6 +1905,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1887
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_3\"]/choice[@req=\"drones_enemy\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1787,11 +1916,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1892
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_3\"]/choice[@req=\"drones_enemy\"]/event/choice/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_storage.xml.append:1900
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_3\"]/choice[@req=\"cloaking_enemy\"]/text"
 msgstr "Tarnung."
@@ -1802,6 +1933,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1908
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_3\"]/choice[@req=\"cloaking_enemy\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1812,11 +1944,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1913
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_3\"]/choice[@req=\"cloaking_enemy\"]/event/choice/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_storage.xml.append:1921
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_3\"]/choice[@req=\"teleporter_enemy\"]/text"
 msgstr "Teleporter."
@@ -1827,6 +1961,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1929
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_3\"]/choice[@req=\"teleporter_enemy\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1837,6 +1972,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1934
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_3\"]/choice[@req=\"teleporter_enemy\"]/event/choice/event/choice/text"
 msgstr "Fortfahren..."
@@ -1852,6 +1988,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1950
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_3\"]/choice[@req=\"mind_enemy\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1862,6 +1999,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1955
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_3\"]/choice[@req=\"mind_enemy\"]/event/choice/event/choice/text"
 msgstr "Fortfahren..."
@@ -1877,6 +2015,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1971
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_3\"]/choice[@req=\"hacking_enemy\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1887,6 +2026,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1976
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_3\"]/choice[@req=\"hacking_enemy\"]/event/choice/event/choice/text"
 msgstr "Fortfahren..."
@@ -1902,6 +2042,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1992
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_3\"]/choice[@req=\"temporal_enemy\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1912,6 +2053,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1997
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_3\"]/choice[@req=\"temporal_enemy\"]/event/choice/event/choice/text"
 msgstr "Fortfahren..."
@@ -1927,6 +2069,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:2013
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_3\"]/choice[@req=\"doors_enemy\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1937,11 +2080,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:2018
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_3\"]/choice[@req=\"doors_enemy\"]/event/choice/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_storage.xml.append:2026
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_3\"]/choice[@req=\"sensors_enemy\"]/text"
 msgstr "Sensoren"
@@ -1952,6 +2097,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:2034
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_3\"]/choice[@req=\"sensors_enemy\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1962,11 +2108,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:2039
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_3\"]/choice[@req=\"sensors_enemy\"]/event/choice/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_storage.xml.append:2047
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_3\"]/choice[@req=\"battery_enemy\"]/text"
 msgstr "Hilfsbatterie"
@@ -1977,6 +2125,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:2055
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_3\"]/choice[@req=\"battery_enemy\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1987,16 +2136,19 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:2060
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_3\"]/choice[@req=\"battery_enemy\"]/event/choice/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_storage.xml.append:2068
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_3\"]/choice[17]/text"
 msgstr "Mach dafür etwas anderes."
 
 #: src-en/data/events_special_storage.xml.append:2072
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_3\"]/choice[18]/text"
 msgstr "Egal, Zeit zu kämpfen!"
@@ -2012,6 +2164,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:2084
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_2\"]/choice[@req=\"weapons_enemy\"]/text"
 msgstr "Waffen."
@@ -2022,6 +2175,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:2092
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_2\"]/choice[@req=\"weapons_enemy\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -2032,11 +2186,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:2097
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_2\"]/choice[@req=\"weapons_enemy\"]/event/choice/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_storage.xml.append:2105
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_2\"]/choice[@req=\"shields_enemy\"]/text"
 msgstr "Schilde."
@@ -2047,6 +2203,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:2113
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_2\"]/choice[@req=\"shields_enemy\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -2057,11 +2214,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:2118
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_2\"]/choice[@req=\"shields_enemy\"]/event/choice/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_storage.xml.append:2126
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_2\"]/choice[@req=\"engines_enemy\"]/text"
 msgstr "Triebwerke."
@@ -2072,6 +2231,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:2134
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_2\"]/choice[@req=\"engines_enemy\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -2082,11 +2242,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:2139
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_2\"]/choice[@req=\"engines_enemy\"]/event/choice/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_storage.xml.append:2147
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_2\"]/choice[@req=\"piloting_enemy\"]/text"
 msgstr "Fliegen."
@@ -2097,6 +2259,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:2155
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_2\"]/choice[@req=\"piloting_enemy\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -2107,11 +2270,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:2160
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_2\"]/choice[@req=\"piloting_enemy\"]/event/choice/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_storage.xml.append:2168
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_2\"]/choice[@req=\"medbay_enemy\"]/text"
 msgstr "Medbay."
@@ -2122,6 +2287,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:2176
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_2\"]/choice[@req=\"medbay_enemy\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -2132,11 +2298,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:2181
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_2\"]/choice[@req=\"medbay_enemy\"]/event/choice/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_storage.xml.append:2189
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_2\"]/choice[@req=\"clonebay_enemy\"]/text"
 msgstr "Teleporter."
@@ -2147,6 +2315,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:2197
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_2\"]/choice[@req=\"clonebay_enemy\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -2157,11 +2326,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:2202
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_2\"]/choice[@req=\"clonebay_enemy\"]/event/choice/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_storage.xml.append:2210
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_2\"]/choice[@req=\"oxygen_enemy\"]/text"
 msgstr "Sauerstoff."
@@ -2172,6 +2343,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:2218
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_2\"]/choice[@req=\"oxygen_enemy\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -2182,6 +2354,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:2223
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_2\"]/choice[@req=\"oxygen_enemy\"]/event/choice/event/choice/text"
 msgstr "Fortfahren..."
@@ -2197,6 +2370,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:2239
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_2\"]/choice[@req=\"drones_enemy\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -2207,11 +2381,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:2244
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_2\"]/choice[@req=\"drones_enemy\"]/event/choice/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_storage.xml.append:2252
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_2\"]/choice[@req=\"cloaking_enemy\"]/text"
 msgstr "Tarnung."
@@ -2222,6 +2398,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:2260
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_2\"]/choice[@req=\"cloaking_enemy\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -2232,11 +2409,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:2265
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_2\"]/choice[@req=\"cloaking_enemy\"]/event/choice/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_storage.xml.append:2273
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_2\"]/choice[@req=\"teleporter_enemy\"]/text"
 msgstr "Teleporter."
@@ -2247,6 +2426,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:2281
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_2\"]/choice[@req=\"teleporter_enemy\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -2257,6 +2437,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:2286
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_2\"]/choice[@req=\"teleporter_enemy\"]/event/choice/event/choice/text"
 msgstr "Fortfahren..."
@@ -2272,6 +2453,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:2302
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_2\"]/choice[@req=\"mind_enemy\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -2282,6 +2464,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:2307
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_2\"]/choice[@req=\"mind_enemy\"]/event/choice/event/choice/text"
 msgstr "Fortfahren..."
@@ -2297,6 +2480,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:2323
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_2\"]/choice[@req=\"hacking_enemy\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -2307,6 +2491,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:2328
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_2\"]/choice[@req=\"hacking_enemy\"]/event/choice/event/choice/text"
 msgstr "Fortfahren..."
@@ -2322,6 +2507,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:2344
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_2\"]/choice[@req=\"temporal_enemy\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -2332,6 +2518,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:2349
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_2\"]/choice[@req=\"temporal_enemy\"]/event/choice/event/choice/text"
 msgstr "Fortfahren..."
@@ -2347,6 +2534,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:2365
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_2\"]/choice[@req=\"doors_enemy\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -2357,11 +2545,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:2370
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_2\"]/choice[@req=\"doors_enemy\"]/event/choice/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_storage.xml.append:2378
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_2\"]/choice[@req=\"sensors_enemy\"]/text"
 msgstr "Sensoren"
@@ -2372,6 +2562,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:2386
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_2\"]/choice[@req=\"sensors_enemy\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -2382,11 +2573,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:2391
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_2\"]/choice[@req=\"sensors_enemy\"]/event/choice/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_storage.xml.append:2399
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_2\"]/choice[@req=\"battery_enemy\"]/text"
 msgstr "Hilfsbatterie"
@@ -2397,6 +2590,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:2407
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_2\"]/choice[@req=\"battery_enemy\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -2407,16 +2601,19 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:2412
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_2\"]/choice[@req=\"battery_enemy\"]/event/choice/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_storage.xml.append:2420
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_2\"]/choice[17]/text"
 msgstr "Mach dafür etwas anderes."
 
 #: src-en/data/events_special_storage.xml.append:2424
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_2\"]/choice[18]/text"
 msgstr "Egal, Zeit zu kämpfen!"
@@ -2432,6 +2629,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:2436
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_1\"]/choice[@req=\"weapons_enemy\"]/text"
 msgstr "Waffen."
@@ -2442,11 +2640,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:2444
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_1\"]/choice[@req=\"weapons_enemy\"]/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_storage.xml.append:2450
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_1\"]/choice[@req=\"shields_enemy\"]/text"
 msgstr "Schilde."
@@ -2457,11 +2657,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:2458
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_1\"]/choice[@req=\"shields_enemy\"]/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_storage.xml.append:2464
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_1\"]/choice[@req=\"engines_enemy\"]/text"
 msgstr "Triebwerke."
@@ -2472,11 +2674,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:2472
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_1\"]/choice[@req=\"engines_enemy\"]/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_storage.xml.append:2478
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_1\"]/choice[@req=\"piloting_enemy\"]/text"
 msgstr "Fliegen."
@@ -2487,11 +2691,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:2486
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_1\"]/choice[@req=\"piloting_enemy\"]/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_storage.xml.append:2492
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_1\"]/choice[@req=\"medbay_enemy\"]/text"
 msgstr "Medbay."
@@ -2502,11 +2708,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:2500
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_1\"]/choice[@req=\"medbay_enemy\"]/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_storage.xml.append:2506
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_1\"]/choice[@req=\"clonebay_enemy\"]/text"
 msgstr "Teleporter."
@@ -2517,11 +2725,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:2514
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_1\"]/choice[@req=\"clonebay_enemy\"]/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_storage.xml.append:2520
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_1\"]/choice[@req=\"oxygen_enemy\"]/text"
 msgstr "Sauerstoff."
@@ -2532,6 +2742,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:2528
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_1\"]/choice[@req=\"oxygen_enemy\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -2547,11 +2758,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:2542
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_1\"]/choice[@req=\"drones_enemy\"]/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_storage.xml.append:2548
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_1\"]/choice[@req=\"cloaking_enemy\"]/text"
 msgstr "Tarnung."
@@ -2562,11 +2775,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:2556
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_1\"]/choice[@req=\"cloaking_enemy\"]/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_storage.xml.append:2562
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_1\"]/choice[@req=\"teleporter_enemy\"]/text"
 msgstr "Teleporter."
@@ -2577,6 +2792,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:2570
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_1\"]/choice[@req=\"teleporter_enemy\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -2592,6 +2808,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:2584
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_1\"]/choice[@req=\"mind_enemy\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -2607,6 +2824,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:2598
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_1\"]/choice[@req=\"hacking_enemy\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -2622,6 +2840,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:2612
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_1\"]/choice[@req=\"temporal_enemy\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -2637,11 +2856,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:2626
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_1\"]/choice[@req=\"doors_enemy\"]/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_storage.xml.append:2632
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_1\"]/choice[@req=\"sensors_enemy\"]/text"
 msgstr "Sensoren"
@@ -2652,11 +2873,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:2640
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_1\"]/choice[@req=\"sensors_enemy\"]/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_storage.xml.append:2646
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_1\"]/choice[@req=\"battery_enemy\"]/text"
 msgstr "Hilfsbatterie"
@@ -2667,16 +2890,19 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:2654
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_1\"]/choice[@req=\"battery_enemy\"]/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_storage.xml.append:2660
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_1\"]/choice[17]/text"
 msgstr "Mach dafür etwas anderes."
 
 #: src-en/data/events_special_storage.xml.append:2664
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_CHECK_EXPLOSIVE_MULTIPLE_1\"]/choice[18]/text"
 msgstr "Egal, Zeit zu kämpfen!"
@@ -2692,6 +2918,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:2691
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"PIP_COMBAT_EXPLOSIVE_MULTIPLE_FIRST\"]/choice/text"
 msgstr "Fortfahren..."
@@ -2702,6 +2929,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:2709
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"PIP_COMBAT_EXPLOSIVE_MULTIPLE_FIGHT\"]/choice/text"
 msgstr "Weiter zum Kampf!"
