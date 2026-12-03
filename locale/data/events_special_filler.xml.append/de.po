@@ -1,17 +1,18 @@
 #
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2025-06-05 07:49+0000\n"
-"Last-Translator: Anonymous <noreply@weblate.org>\n"
+"PO-Revision-Date: 2026-12-07 16:18+0000\n"
+"Last-Translator: Weblate Admin <arb@hyperq.be>\n"
 "Language-Team: German <https://weblate.hyperq.be/projects/piracy-is-poggers/dataevents_special_fillerxmlappend/de/>\n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.11.4\n"
+"X-Generator: Weblate 2026.12.1\n"
 
 #: src-en/data/events_special_filler.xml.append:15
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//mod:findName[@name=\"FILLER_HIVECHOICE\"]/mod:findWithChildLike/mod:selector"
 msgstr "Greife den Piraten an."
@@ -22,6 +23,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_filler.xml.append:31
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//mod:findName[@name=\"MERCENARY_DELIVERY_INTEREST\"]/mod:findWithChildLike/mod:findLike/mod-"
 "append:choice/text"
@@ -40,6 +42,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_filler.xml.append:45
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//mod:findName[@name=\"QUEST_MERCENARY_DELIVERY_END\"]/mod-"
 "append:choice/event/choice/text"
@@ -51,72 +54,85 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_filler.xml.append:56
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//mod:findName[@name=\"QUEST_MERCENARY_DELIVERY_TRANSFER\"]/mod:findWithChildLike/mod-"
 "append:choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_filler.xml.append:64
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//mod:findName[@name=\"FILLER_SELL_MISSILES\"]/mod:findWithChildLike[1]/mod:selector"
 msgstr "5 Raketen für 15 Schrott verkaufen."
 
 #: src-en/data/events_special_filler.xml.append:67
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//mod:findName[@name=\"FILLER_SELL_MISSILES\"]/mod:findWithChildLike[1]/mod:findLike/mod-"
 "append:choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_filler.xml.append:73
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//mod:findName[@name=\"FILLER_SELL_MISSILES\"]/mod:findWithChildLike[2]/mod:selector"
 msgstr "10 Raketen für 30 Schrott verkaufen."
 
 #: src-en/data/events_special_filler.xml.append:76
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//mod:findName[@name=\"FILLER_SELL_MISSILES\"]/mod:findWithChildLike[2]/mod:findLike/mod-"
 "append:choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_filler.xml.append:82
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//mod:findName[@name=\"FILLER_SELL_MISSILES\"]/mod:findWithChildLike[3]/mod:selector"
 msgstr "15 Raketen für 45 Schrott verkaufen."
 
 #: src-en/data/events_special_filler.xml.append:85
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//mod:findName[@name=\"FILLER_SELL_MISSILES\"]/mod:findWithChildLike[3]/mod:findLike/mod-"
 "append:choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_filler.xml.append:91
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//mod:findName[@name=\"FILLER_SELL_MISSILES\"]/mod:findWithChildLike[4]/mod:selector"
 msgstr "Greife die Station an!"
 
 #: src-en/data/events_special_filler.xml.append:104
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//mod:findName[@name=\"FILLER_CROPS\"]/mod:findWithChildLike/mod:selector"
 msgstr "Greife den Piraten an."
 
 #: src-en/data/events_special_filler.xml.append:150
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//mod:findName[@name=\"FILLER_DISTRESS_MINER\"]/mod:findLike[1]/mod:findLike/mod-"
 "append:choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_filler.xml.append:159
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//mod:findName[@name=\"FILLER_DISTRESS_MINER\"]/mod:findLike[2]/mod:findLike/mod-"
 "append:choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_filler.xml.append:168
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//mod:findName[@name=\"DISTRESS_MINER_SHOOT\"]/mod:findWithChildLike/mod:selector"
 msgstr "Du feuerst ein paar Salven in den Felsen und er beginnt zu zittern und auseinanderzubrechen. Ohne Schilde muss das Piratenschiff einige Schläge einstecken, kann sich aber schließlich befreien. Sie danken dir für deine Hilfe."
 
 #: src-en/data/events_special_filler.xml.append:170
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//mod:findName[@name=\"DISTRESS_MINER_SHOOT\"]/mod:findWithChildLike/mod-"
 "append:choice/text"
@@ -129,6 +145,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_filler.xml.append:251
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//mod:findName[@name=\"DOCK_DRONE_SALESMAN\"]/mod:findWithChildLike[1]/mod:selector"
 msgstr "Ein paar Drohnenteile kaufen."
@@ -140,12 +157,14 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_filler.xml.append:255
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//mod:findName[@name=\"DOCK_DRONE_SALESMAN\"]/mod:findWithChildLike[1]/mod:findLike/mod-"
 "append:choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_filler.xml.append:261
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//mod:findName[@name=\"DOCK_DRONE_SALESMAN\"]/mod:findWithChildLike[2]/mod:selector"
 msgstr "Einen Drohnenbauplan kaufen."
@@ -162,6 +181,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_filler.xml.append:278
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//mod:findName[@name=\"DOCK_DRONE_SALESMAN\"]/mod:findLike[1]/mod:findLike/mod-"
 "append:choice/text"
@@ -174,6 +194,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_filler.xml.append:288
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//mod:findName[@name=\"DOCK_DRONE_SALESMAN\"]/mod:findLike[2]/mod:findLike/mod-"
 "append:choice/text"
@@ -186,6 +207,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_filler.xml.append:298
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//mod:findName[@name=\"DOCK_DRONE_SALESMAN\"]/mod:findLike[3]/mod:findLike/mod-"
 "append:choice/text"
@@ -197,6 +219,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_filler.xml.append:312
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//event[@name=\"DOCK_WEAPON_SALESMAN\"]/choice[1]/text"
 msgstr "Kaufe ein paar Raketen."
@@ -207,6 +230,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_filler.xml.append:320
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//event[@name=\"DOCK_WEAPON_SALESMAN\"]/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
@@ -222,6 +246,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_filler.xml.append:334
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//event[@name=\"DOCK_WEAPON_SALESMAN\"]/choice[2]/event/choice/text"
 msgstr "Fortfahren..."
@@ -239,6 +264,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_filler.xml.append:348
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//event[@name=\"DOCK_WEAPON_SALESMAN\"]/choice[@req=\"weapons\""
 " and not(@lvl)]/event/choice/text"
@@ -257,6 +283,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_filler.xml.append:362
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//event[@name=\"DOCK_WEAPON_SALESMAN\"]/choice[@req=\"weapons\""
 " and @lvl=\"4\"]/event/choice/text"
@@ -275,22 +302,26 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_filler.xml.append:376
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//event[@name=\"DOCK_WEAPON_SALESMAN\"]/choice[@req=\"weapons\""
 " and @lvl=\"6\"]/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_filler.xml.append:382
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//event[@name=\"DOCK_WEAPON_SALESMAN\"]/choice[6]/text"
 msgstr "Nichts kaufen."
 
 #: src-en/data/events_special_filler.xml.append:384
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//event[@name=\"DOCK_WEAPON_SALESMAN\"]/choice[6]/event/text"
 msgstr "\"Oh, das ist aber schade! Gute Reise noch.\" Als du wieder auf der Brücke bist, wird dein Schiff von Explosionen erschüttert. Die Piraten haben ihre Waffen aktiviert! Dann erhältst du eine Nachricht: \"Sie sollten nicht die Zeit anderer Leute verschwenden, Kapitän!\""
 
 #: src-en/data/events_special_filler.xml.append:387
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//event[@name=\"DOCK_WEAPON_SALESMAN\"]/choice[6]/event/choice/text"
 msgstr "Fortfahren..."
@@ -301,6 +332,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_filler.xml.append:405
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//event[@name=\"DOCK_DRONE_SALESMAN_SAFE\"]/choice[1]/text"
 msgstr "Ein paar Drohnenteile kaufen."
@@ -311,6 +343,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_filler.xml.append:413
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//event[@name=\"DOCK_DRONE_SALESMAN_SAFE\"]/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
@@ -326,11 +359,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_filler.xml.append:427
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//event[@name=\"DOCK_DRONE_SALESMAN_SAFE\"]/choice[2]/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_filler.xml.append:433
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//event[@name=\"DOCK_DRONE_SALESMAN_SAFE\"]/choice[3]/text"
 msgstr "Einen Drohnenbauplan kaufen."
@@ -341,11 +376,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_filler.xml.append:441
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//event[@name=\"DOCK_DRONE_SALESMAN_SAFE\"]/choice[3]/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_filler.xml.append:447
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//event[@name=\"DOCK_DRONE_SALESMAN_SAFE\"]/choice[4]/text"
 msgstr "Einen Drohnenbauplan kaufen."
@@ -356,6 +393,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_filler.xml.append:455
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//event[@name=\"DOCK_DRONE_SALESMAN_SAFE\"]/choice[4]/event/choice/text"
 msgstr "Fortfahren..."
@@ -371,6 +409,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_filler.xml.append:469
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//event[@name=\"DOCK_DRONE_SALESMAN_SAFE\"]/choice[5]/event/choice/text"
 msgstr "Fortfahren..."
@@ -386,11 +425,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_filler.xml.append:483
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//event[@name=\"DOCK_DRONE_SALESMAN_SAFE\"]/choice[6]/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_filler.xml.append:489
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//event[@name=\"DOCK_DRONE_SALESMAN_SAFE\"]/choice[@req=\"drones\""
 " and not(@lvl)]/text"
@@ -403,12 +444,14 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_filler.xml.append:497
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//event[@name=\"DOCK_DRONE_SALESMAN_SAFE\"]/choice[@req=\"drones\""
 " and not(@lvl)]/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_filler.xml.append:503
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//event[@name=\"DOCK_DRONE_SALESMAN_SAFE\"]/choice[@req=\"drones\""
 " and @lvl=\"5\"]/text"
@@ -421,12 +464,14 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_filler.xml.append:511
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//event[@name=\"DOCK_DRONE_SALESMAN_SAFE\"]/choice[@req=\"drones\""
 " and @lvl=\"5\"]/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_filler.xml.append:517
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//event[@name=\"DOCK_DRONE_SALESMAN_SAFE\"]/choice[9]/text"
 msgstr "Nichts kaufen."
@@ -437,11 +482,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_filler.xml.append:521
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//event[@name=\"DOCK_DRONE_SALESMAN_SAFE\"]/choice[9]/event/choice[1]/text"
 msgstr "Tue etwas an Bord des Schiffs."
 
 #: src-en/data/events_special_filler.xml.append:525
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//event[@name=\"DOCK_DRONE_SALESMAN_SAFE\"]/choice[9]/event/choice[2]/text"
 msgstr "Nichts tun."
@@ -462,6 +509,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_filler.xml.append:543
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//event[@name=\"DOCK_WEAPON_SALESMAN_SAFE\"]/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
@@ -477,6 +525,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_filler.xml.append:557
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//event[@name=\"DOCK_WEAPON_SALESMAN_SAFE\"]/choice[2]/event/choice/text"
 msgstr "Fortfahren..."
@@ -492,6 +541,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_filler.xml.append:571
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//event[@name=\"DOCK_WEAPON_SALESMAN_SAFE\"]/choice[3]/event/choice/text"
 msgstr "Fortfahren..."
@@ -507,6 +557,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_filler.xml.append:585
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//event[@name=\"DOCK_WEAPON_SALESMAN_SAFE\"]/choice[4]/event/choice/text"
 msgstr "Fortfahren..."
@@ -522,6 +573,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_filler.xml.append:599
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//event[@name=\"DOCK_WEAPON_SALESMAN_SAFE\"]/choice[5]/event/choice/text"
 msgstr "Fortfahren..."
@@ -537,6 +589,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_filler.xml.append:613
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//event[@name=\"DOCK_WEAPON_SALESMAN_SAFE\"]/choice[6]/event/choice/text"
 msgstr "Fortfahren..."
@@ -554,6 +607,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_filler.xml.append:627
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//event[@name=\"DOCK_WEAPON_SALESMAN_SAFE\"]/choice[@req=\"weapons\""
 " and not(@lvl)]/event/choice/text"
@@ -572,12 +626,14 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_filler.xml.append:641
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//event[@name=\"DOCK_WEAPON_SALESMAN_SAFE\"]/choice[@req=\"weapons\""
 " and @lvl=\"5\"]/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_filler.xml.append:647
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//event[@name=\"DOCK_WEAPON_SALESMAN_SAFE\"]/choice[9]/text"
 msgstr "Nichts kaufen."
@@ -588,11 +644,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_filler.xml.append:651
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//event[@name=\"DOCK_WEAPON_SALESMAN_SAFE\"]/choice[9]/event/choice[1]/text"
 msgstr "Tue etwas an Bord des Schiffs."
 
 #: src-en/data/events_special_filler.xml.append:655
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//event[@name=\"DOCK_WEAPON_SALESMAN_SAFE\"]/choice[9]/event/choice[2]/text"
 msgstr "Nichts tun."
@@ -603,6 +661,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_filler.xml.append:685
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//event[@name=\"PIRATE_CIVILIAN_SLAVER\"]/choice[1]/text"
 msgstr "Helfe dem Zivilistenschiff."
@@ -613,6 +672,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_filler.xml.append:690
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//event[@name=\"PIRATE_CIVILIAN_SLAVER\"]/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
@@ -628,26 +688,31 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_filler.xml.append:701
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//event[@name=\"PIRATE_CIVILIAN_SLAVER\"]/choice[2]/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_filler.xml.append:707
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//event[@name=\"PIRATE_CIVILIAN_SLAVER\"]/choice[3]/text"
 msgstr "Mische dich nicht ein."
 
 #: src-en/data/events_special_filler.xml.append:709
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//event[@name=\"PIRATE_CIVILIAN_SLAVER\"]/choice[3]/event/text"
 msgstr "Durch den Kampf entfernen sie sich aus deiner unmittelbaren Scanreichweite und nach einiger Zeit verstummen die Notrufe."
 
 #: src-en/data/events_special_filler.xml.append:711
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//event[@name=\"PIRATE_CIVILIAN_SLAVER\"]/choice[3]/event/choice[1]/text"
 msgstr "Tue etwas an Bord des Schiffs."
 
 #: src-en/data/events_special_filler.xml.append:715
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//event[@name=\"PIRATE_CIVILIAN_SLAVER\"]/choice[3]/event/choice[2]/text"
 msgstr "Nichts tun."
@@ -663,6 +728,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_filler.xml.append:729
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//event[@name=\"PIRATE_CIVILIAN_MERCENARY\"]/choice[1]/text"
 msgstr "Helfe dem Zivilistenschiff."
@@ -673,6 +739,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_filler.xml.append:734
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//event[@name=\"PIRATE_CIVILIAN_MERCENARY\"]/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
@@ -688,26 +755,31 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_filler.xml.append:745
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//event[@name=\"PIRATE_CIVILIAN_MERCENARY\"]/choice[2]/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_filler.xml.append:751
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//event[@name=\"PIRATE_CIVILIAN_MERCENARY\"]/choice[3]/text"
 msgstr "Mische dich nicht ein."
 
 #: src-en/data/events_special_filler.xml.append:753
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//event[@name=\"PIRATE_CIVILIAN_MERCENARY\"]/choice[3]/event/text"
 msgstr "Durch den Kampf entfernen sie sich aus deiner unmittelbaren Scanreichweite und nach einiger Zeit verstummen die Notrufe."
 
 #: src-en/data/events_special_filler.xml.append:755
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//event[@name=\"PIRATE_CIVILIAN_MERCENARY\"]/choice[3]/event/choice[1]/text"
 msgstr "Tue etwas an Bord des Schiffs."
 
 #: src-en/data/events_special_filler.xml.append:759
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//event[@name=\"PIRATE_CIVILIAN_MERCENARY\"]/choice[3]/event/choice[2]/text"
 msgstr "Nichts tun."
@@ -723,6 +795,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_filler.xml.append:773
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//event[@name=\"PIRATE_CIVILIAN_SMUGGLER\"]/choice[1]/text"
 msgstr "Helfe dem Zivilistenschiff."
@@ -733,6 +806,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_filler.xml.append:778
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//event[@name=\"PIRATE_CIVILIAN_SMUGGLER\"]/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
@@ -748,26 +822,31 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_filler.xml.append:789
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//event[@name=\"PIRATE_CIVILIAN_SMUGGLER\"]/choice[2]/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_filler.xml.append:795
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//event[@name=\"PIRATE_CIVILIAN_SMUGGLER\"]/choice[3]/text"
 msgstr "Mische dich nicht ein."
 
 #: src-en/data/events_special_filler.xml.append:797
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//event[@name=\"PIRATE_CIVILIAN_SMUGGLER\"]/choice[3]/event/text"
 msgstr "Durch den Kampf entfernen sie sich aus deiner unmittelbaren Scanreichweite und nach einiger Zeit verstummen die Notrufe."
 
 #: src-en/data/events_special_filler.xml.append:799
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//event[@name=\"PIRATE_CIVILIAN_SMUGGLER\"]/choice[3]/event/choice[1]/text"
 msgstr "Tue etwas an Bord des Schiffs."
 
 #: src-en/data/events_special_filler.xml.append:803
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//event[@name=\"PIRATE_CIVILIAN_SMUGGLER\"]/choice[3]/event/choice[2]/text"
 msgstr "Nichts tun."
@@ -778,11 +857,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_filler.xml.append:817
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//eventList[@name=\"SLAVER_CIVILIAN_BEACON_BEAM\"]/event[1]/text"
 msgstr "Da es eine größere Bedrohung (und möglicherweise Beute) entdeckt, wendet das Piratenschiff und greift dich an."
 
 #: src-en/data/events_special_filler.xml.append:820
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//eventList[@name=\"SLAVER_CIVILIAN_BEACON_BEAM\"]/event[1]/choice/text"
 msgstr "Fortfahren..."
@@ -793,6 +874,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_filler.xml.append:827
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//eventList[@name=\"SLAVER_CIVILIAN_BEACON_BEAM\"]/event[2]/choice/text"
 msgstr "Fortfahren..."
@@ -803,16 +885,19 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_filler.xml.append:838
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//eventList[@name=\"MERCENARY_CIVILIAN_BEACON_BEAM\"]/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_filler.xml.append:846
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//eventList[@name=\"SMUGGLER_CIVILIAN_BEACON_BEAM\"]/event[1]/text"
 msgstr "Da es eine größere Bedrohung (und möglicherweise Beute) entdeckt, wendet das Piratenschiff und greift dich an."
 
 #: src-en/data/events_special_filler.xml.append:849
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//eventList[@name=\"SMUGGLER_CIVILIAN_BEACON_BEAM\"]/event[1]/choice/text"
 msgstr "Fortfahren..."
@@ -823,31 +908,37 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_filler.xml.append:856
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//eventList[@name=\"SMUGGLER_CIVILIAN_BEACON_BEAM\"]/event[2]/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_filler.xml.append:865
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//eventList[@name=\"SAVE_CIVILIAN_LIST_SLAVER\"]/event[1]/text"
 msgstr "Das Schiff, welches du gerettet hast, wurde schwer im Kampf beschädigt. Ein großer Teil der Crew akzeptiert dein Angebot, an einer Station in der Nähe abgesetzt zu werden. Einer bietet an bei dir zu bleiben und deiner Crew beizutreten."
 
 #: src-en/data/events_special_filler.xml.append:867
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//eventList[@name=\"SAVE_CIVILIAN_LIST_SLAVER\"]/event[1]/choice[1]/text"
 msgstr "Willkommen an Bord!"
 
 #: src-en/data/events_special_filler.xml.append:869
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//eventList[@name=\"SAVE_CIVILIAN_LIST_SLAVER\"]/event[1]/choice[1]/event/text"
 msgstr "Der Überlebende kommt an Bord."
 
 #: src-en/data/events_special_filler.xml.append:872
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//eventList[@name=\"SAVE_CIVILIAN_LIST_SLAVER\"]/event[1]/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_filler.xml.append:878
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//eventList[@name=\"SAVE_CIVILIAN_LIST_SLAVER\"]/event[1]/choice[2]/text"
 msgstr "Lehne sein Angebot ab."
@@ -858,26 +949,31 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_filler.xml.append:886
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//eventList[@name=\"SAVE_CIVILIAN_LIST_SLAVER\"]/event[2]/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_filler.xml.append:891
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//eventList[@name=\"SAVE_CIVILIAN_LIST_SLAVER\"]/event[3]/text"
 msgstr "Es scheint, dass die Crew den Angriff nicht überlebt hat. Du nimmst was du kriegen kannst, aus den Trümmern des Schiffs."
 
 #: src-en/data/events_special_filler.xml.append:894
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//eventList[@name=\"SAVE_CIVILIAN_LIST_SLAVER\"]/event[3]/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_filler.xml.append:899
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//eventList[@name=\"SAVE_CIVILIAN_LIST_SLAVER\"]/event[4]/text"
 msgstr "Sie antworten, \"Es ist gut, dass du rechtzeitig hergekommen bist; sonst wären wir jetzt tot. Ich bin ein Schiffsbauer und würden dir helfen wollen, wie du mir geholfen hast.\""
 
 #: src-en/data/events_special_filler.xml.append:901
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//eventList[@name=\"SAVE_CIVILIAN_LIST_SLAVER\"]/event[4]/choice/text"
 msgstr "Der Kapitän bietet an, ein Teil seiner Ausrüstung auf deinem Schiff zu installieren."
@@ -888,16 +984,19 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_filler.xml.append:906
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//eventList[@name=\"SAVE_CIVILIAN_LIST_SLAVER\"]/event[4]/choice/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_filler.xml.append:913
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//eventList[@name=\"SAVE_CIVILIAN_LIST_SLAVER\"]/event[5]/text"
 msgstr "\"Dieser Sektor ist zunehmend gefährlich geworden, für die Freunde der Föderation. Ich denke, dass meine Crew einen Teil der Hülle, als Dank reparieren kann.\""
 
 #: src-en/data/events_special_filler.xml.append:916
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//eventList[@name=\"SAVE_CIVILIAN_LIST_SLAVER\"]/event[5]/choice/text"
 msgstr "Fortfahren..."
@@ -908,31 +1007,37 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_filler.xml.append:923
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//eventList[@name=\"SAVE_CIVILIAN_LIST_SLAVER\"]/event[6]/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_filler.xml.append:931
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//eventList[@name=\"SAVE_CIVILIAN_LIST_MERCENARY\"]/event[1]/text"
 msgstr "Das Schiff, welches du gerettet hast, wurde schwer im Kampf beschädigt. Ein großer Teil der Crew akzeptiert dein Angebot, an einer Station in der Nähe abgesetzt zu werden. Einer bietet an bei dir zu bleiben und deiner Crew beizutreten."
 
 #: src-en/data/events_special_filler.xml.append:933
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//eventList[@name=\"SAVE_CIVILIAN_LIST_MERCENARY\"]/event[1]/choice[1]/text"
 msgstr "Willkommen an Bord!"
 
 #: src-en/data/events_special_filler.xml.append:935
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//eventList[@name=\"SAVE_CIVILIAN_LIST_MERCENARY\"]/event[1]/choice[1]/event/text"
 msgstr "Der Überlebende kommt an Bord."
 
 #: src-en/data/events_special_filler.xml.append:938
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//eventList[@name=\"SAVE_CIVILIAN_LIST_MERCENARY\"]/event[1]/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_filler.xml.append:944
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//eventList[@name=\"SAVE_CIVILIAN_LIST_MERCENARY\"]/event[1]/choice[2]/text"
 msgstr "Lehne sein Angebot ab."
@@ -943,26 +1048,31 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_filler.xml.append:952
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//eventList[@name=\"SAVE_CIVILIAN_LIST_MERCENARY\"]/event[2]/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_filler.xml.append:957
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//eventList[@name=\"SAVE_CIVILIAN_LIST_MERCENARY\"]/event[3]/text"
 msgstr "Es scheint, dass die Crew den Angriff nicht überlebt hat. Du nimmst was du kriegen kannst, aus den Trümmern des Schiffs."
 
 #: src-en/data/events_special_filler.xml.append:960
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//eventList[@name=\"SAVE_CIVILIAN_LIST_MERCENARY\"]/event[3]/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_filler.xml.append:965
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//eventList[@name=\"SAVE_CIVILIAN_LIST_MERCENARY\"]/event[4]/text"
 msgstr "Sie antworten, \"Es ist gut, dass du rechtzeitig hergekommen bist; sonst wären wir jetzt tot. Ich bin ein Schiffsbauer und würden dir helfen wollen, wie du mir geholfen hast.\""
 
 #: src-en/data/events_special_filler.xml.append:967
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//eventList[@name=\"SAVE_CIVILIAN_LIST_MERCENARY\"]/event[4]/choice/text"
 msgstr "Der Kapitän bietet an, ein Teil seiner Ausrüstung auf deinem Schiff zu installieren."
@@ -973,16 +1083,19 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_filler.xml.append:972
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//eventList[@name=\"SAVE_CIVILIAN_LIST_MERCENARY\"]/event[4]/choice/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_filler.xml.append:979
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//eventList[@name=\"SAVE_CIVILIAN_LIST_MERCENARY\"]/event[5]/text"
 msgstr "\"Dieser Sektor ist zunehmend gefährlich geworden, für die Freunde der Föderation. Ich denke, dass meine Crew einen Teil der Hülle, als Dank reparieren kann.\""
 
 #: src-en/data/events_special_filler.xml.append:982
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//eventList[@name=\"SAVE_CIVILIAN_LIST_MERCENARY\"]/event[5]/choice/text"
 msgstr "Fortfahren..."
@@ -993,31 +1106,37 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_filler.xml.append:989
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//eventList[@name=\"SAVE_CIVILIAN_LIST_MERCENARY\"]/event[6]/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_filler.xml.append:997
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//eventList[@name=\"SAVE_CIVILIAN_LIST_SMUGGLER\"]/event[1]/text"
 msgstr "Das Schiff, welches du gerettet hast, wurde schwer im Kampf beschädigt. Ein großer Teil der Crew akzeptiert dein Angebot, an einer Station in der Nähe abgesetzt zu werden. Einer bietet an bei dir zu bleiben und deiner Crew beizutreten."
 
 #: src-en/data/events_special_filler.xml.append:999
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//eventList[@name=\"SAVE_CIVILIAN_LIST_SMUGGLER\"]/event[1]/choice[1]/text"
 msgstr "Willkommen an Bord!"
 
 #: src-en/data/events_special_filler.xml.append:1001
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//eventList[@name=\"SAVE_CIVILIAN_LIST_SMUGGLER\"]/event[1]/choice[1]/event/text"
 msgstr "Der Überlebende kommt an Bord."
 
 #: src-en/data/events_special_filler.xml.append:1004
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//eventList[@name=\"SAVE_CIVILIAN_LIST_SMUGGLER\"]/event[1]/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_filler.xml.append:1010
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//eventList[@name=\"SAVE_CIVILIAN_LIST_SMUGGLER\"]/event[1]/choice[2]/text"
 msgstr "Lehne sein Angebot ab."
@@ -1028,26 +1147,31 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_filler.xml.append:1018
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//eventList[@name=\"SAVE_CIVILIAN_LIST_SMUGGLER\"]/event[2]/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_filler.xml.append:1023
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//eventList[@name=\"SAVE_CIVILIAN_LIST_SMUGGLER\"]/event[3]/text"
 msgstr "Es scheint, dass die Crew den Angriff nicht überlebt hat. Du nimmst was du kriegen kannst, aus den Trümmern des Schiffs."
 
 #: src-en/data/events_special_filler.xml.append:1026
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//eventList[@name=\"SAVE_CIVILIAN_LIST_SMUGGLER\"]/event[3]/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_filler.xml.append:1031
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//eventList[@name=\"SAVE_CIVILIAN_LIST_SMUGGLER\"]/event[4]/text"
 msgstr "Sie antworten, \"Es ist gut, dass du rechtzeitig hergekommen bist; sonst wären wir jetzt tot. Ich bin ein Schiffsbauer und würden dir helfen wollen, wie du mir geholfen hast.\""
 
 #: src-en/data/events_special_filler.xml.append:1033
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//eventList[@name=\"SAVE_CIVILIAN_LIST_SMUGGLER\"]/event[4]/choice/text"
 msgstr "Der Kapitän bietet an, ein Teil seiner Ausrüstung auf deinem Schiff zu installieren."
@@ -1058,16 +1182,19 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_filler.xml.append:1038
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//eventList[@name=\"SAVE_CIVILIAN_LIST_SMUGGLER\"]/event[4]/choice/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_filler.xml.append:1045
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//eventList[@name=\"SAVE_CIVILIAN_LIST_SMUGGLER\"]/event[5]/text"
 msgstr "\"Dieser Sektor ist zunehmend gefährlich geworden, für die Freunde der Föderation. Ich denke, dass meine Crew einen Teil der Hülle, als Dank reparieren kann.\""
 
 #: src-en/data/events_special_filler.xml.append:1048
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//eventList[@name=\"SAVE_CIVILIAN_LIST_SMUGGLER\"]/event[5]/choice/text"
 msgstr "Fortfahren..."
@@ -1078,6 +1205,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_filler.xml.append:1055
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//eventList[@name=\"SAVE_CIVILIAN_LIST_SMUGGLER\"]/event[6]/choice/text"
 msgstr "Fortfahren..."
@@ -1158,6 +1286,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_filler.xml.append:1117
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//event[@name=\"SURRENDER_SLAVER_CIVILIAN\"]/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1173,6 +1302,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_filler.xml.append:1133
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//eventList[@name=\"SLAVER_CIVILIAN_SCRAP\"]/event[1]/choice/text"
 msgstr "Fortfahren..."
@@ -1183,6 +1313,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_filler.xml.append:1141
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//eventList[@name=\"SLAVER_CIVILIAN_SCRAP\"]/event[2]/choice/text"
 msgstr "Fortfahren..."
@@ -1193,6 +1324,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_filler.xml.append:1149
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//eventList[@name=\"SLAVER_CIVILIAN_SCRAP\"]/event[3]/choice/text"
 msgstr "Fortfahren..."
@@ -1203,6 +1335,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_filler.xml.append:1157
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//eventList[@name=\"SLAVER_CIVILIAN_SCRAP\"]/event[4]/choice/text"
 msgstr "Fortfahren..."
@@ -1213,6 +1346,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_filler.xml.append:1166
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//eventList[@name=\"SLAVER_CIVILIAN_SCRAP\"]/event[5]/choice/text"
 msgstr "Fortfahren..."
@@ -1233,6 +1367,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_filler.xml.append:1183
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//event[@name=\"SURRENDER_MERCENARY_CIVILIAN\"]/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1258,6 +1393,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_filler.xml.append:1204
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//event[@name=\"SURRENDER_SMUGGLER_CIVILIAN\"]/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1273,6 +1409,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_filler.xml.append:1219
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//event[@name=\"DESTROYED_SLAVER_CIVILIAN\"]/choice/text"
 msgstr "Fortfahren..."
@@ -1288,6 +1425,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_filler.xml.append:1229
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//event[@name=\"DEAD_CREW_SLAVER_CIVILIAN\"]/choice/text"
 msgstr "Fortfahren..."
@@ -1303,6 +1441,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_filler.xml.append:1240
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//event[@name=\"DESTROYED_MERCENARY_CIVILIAN\"]/choice/text"
 msgstr "Fortfahren..."
@@ -1313,6 +1452,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_filler.xml.append:1245
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//event[@name=\"DESTROYED_MERCENARY_CIVILIAN\"]/choice/event/choice/text"
 msgstr "Fortfahren..."
@@ -1323,6 +1463,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_filler.xml.append:1255
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//event[@name=\"DEAD_CREW_MERCENARY_CIVILIAN\"]/choice/text"
 msgstr "Fortfahren..."
@@ -1333,6 +1474,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_filler.xml.append:1260
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//event[@name=\"DEAD_CREW_MERCENARY_CIVILIAN\"]/choice/event/choice/text"
 msgstr "Fortfahren..."
@@ -1343,6 +1485,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_filler.xml.append:1271
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//event[@name=\"DESTROYED_SMUGGLER_CIVILIAN\"]/choice/text"
 msgstr "Fortfahren..."
@@ -1358,6 +1501,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_filler.xml.append:1281
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//event[@name=\"DEAD_CREW_SMUGGLER_CIVILIAN\"]/choice/text"
 msgstr "Fortfahren..."
@@ -1368,6 +1512,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_filler.xml.append:1286
+#, fuzzy
 msgid ""
 "data/events_special_filler.xml.append$//event[@name=\"DEAD_CREW_SMUGGLER_CIVILIAN\"]/choice/event/choice/text"
 msgstr "Fortfahren..."
