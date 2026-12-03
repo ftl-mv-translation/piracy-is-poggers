@@ -1,21 +1,22 @@
 #
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2025-06-05 07:49+0000\n"
-"Last-Translator: Anonymous <noreply@weblate.org>\n"
+"PO-Revision-Date: 2026-12-07 16:18+0000\n"
+"Last-Translator: Weblate Admin <arb@hyperq.be>\n"
 "Language-Team: German <https://weblate.hyperq.be/projects/piracy-is-poggers/dataevents_special_piracyxmlappend/de/>\n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.11.4\n"
+"X-Generator: Weblate 2026.12.1\n"
 
 #: src-en/data/events_special_piracy.xml.append:4
 msgid "data/events_special_piracy.xml.append$//event[@name=\"PIRACY_INTRO\"]/text"
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:27
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIRACY_INTRO\"]/choice/text"
 msgstr "Fortfahren..."
@@ -25,51 +26,61 @@ msgid "data/events_special_piracy.xml.append$//event[@name=\"PIRACY_RESET\"]/tex
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:112
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$/dummyroot/FTL/event[@name=\"SLAVER_FRIENDLY\"]/choice[1]/text"
 msgstr "Sieh an, was sie anbieten."
 
 #: src-en/data/events_special_piracy.xml.append:116
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$/dummyroot/FTL/event[@name=\"SLAVER_FRIENDLY\"]/choice[2]/text"
 msgstr "Greift den Sklavenhändler an."
 
 #: src-en/data/events_special_piracy.xml.append:118
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$/dummyroot/FTL/event[@name=\"SLAVER_FRIENDLY\"]/choice[2]/event/text"
 msgstr "Sklavenhändler sind der Abschaum der Galaxis. Du wirst der Gerechtigkeit Genüge tun, wenn du ihn auslöscht."
 
 #: src-en/data/events_special_piracy.xml.append:121
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$/dummyroot/FTL/event[@name=\"SLAVER_FRIENDLY\"]/choice[2]/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_piracy.xml.append:127
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$/dummyroot/FTL/event[@name=\"SLAVER_FRIENDLY\"]/choice[@req=\"teleporter\"]/text"
 msgstr "(Upg. Teleporter) Benutze deinen Teleporter, um zu versuchen, das Schiff zu entern und einige der Sklaven zu befreien."
 
 #: src-en/data/events_special_piracy.xml.append:131
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$/dummyroot/FTL/event[@name=\"SLAVER_FRIENDLY\"]/choice[4]/text"
 msgstr "Ignorieren den Sklavenhändler und setzen deinen Weg fort."
 
 #: src-en/data/events_special_piracy.xml.append:133
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$/dummyroot/FTL/event[@name=\"SLAVER_FRIENDLY\"]/choice[4]/event/text"
 msgstr "Du bist nicht an Sklavenhaltern interessiert."
 
 #: src-en/data/events_special_piracy.xml.append:135
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$/dummyroot/FTL/event[@name=\"SLAVER_FRIENDLY\"]/choice[4]/event/choice[1]/text"
 msgstr "Tue etwas an Bord des Schiffs."
 
 #: src-en/data/events_special_piracy.xml.append:139
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$/dummyroot/FTL/event[@name=\"SLAVER_FRIENDLY\"]/choice[4]/event/choice[2]/text"
 msgstr "Nichts tun."
 
 #: src-en/data/events_special_piracy.xml.append:145
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$/dummyroot/FTL/event[@name=\"SLAVER_FRIENDLY\"]/choice[@req=\"FEDERATION_DATABASE\"]/text"
 msgstr "[Förderation Datenbank] Was ist Tiiikaka?"
@@ -177,51 +188,61 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:224
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SLAVER_FRIENDLY_START\"]/choice[1]/text"
 msgstr "Sieh an, was sie anbieten."
 
 #: src-en/data/events_special_piracy.xml.append:228
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SLAVER_FRIENDLY_START\"]/choice[2]/text"
 msgstr "Greift den Sklavenhändler an."
 
 #: src-en/data/events_special_piracy.xml.append:230
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SLAVER_FRIENDLY_START\"]/choice[2]/event/text"
 msgstr "Sklavenhändler sind der Abschaum der Galaxis. Du wirst der Gerechtigkeit Genüge tun, wenn du ihn auslöscht."
 
 #: src-en/data/events_special_piracy.xml.append:233
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SLAVER_FRIENDLY_START\"]/choice[2]/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_piracy.xml.append:239
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SLAVER_FRIENDLY_START\"]/choice[@req=\"teleporter\"]/text"
 msgstr "(Upg. Teleporter) Benutze deinen Teleporter, um zu versuchen, das Schiff zu entern und einige der Sklaven zu befreien."
 
 #: src-en/data/events_special_piracy.xml.append:243
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SLAVER_FRIENDLY_START\"]/choice[4]/text"
 msgstr "Ignorieren den Sklavenhändler und setzen deinen Weg fort."
 
 #: src-en/data/events_special_piracy.xml.append:245
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SLAVER_FRIENDLY_START\"]/choice[4]/event/text"
 msgstr "Du bist nicht an Sklavenhaltern interessiert."
 
 #: src-en/data/events_special_piracy.xml.append:247
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SLAVER_FRIENDLY_START\"]/choice[4]/event/choice[1]/text"
 msgstr "Tue etwas an Bord des Schiffs."
 
 #: src-en/data/events_special_piracy.xml.append:251
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SLAVER_FRIENDLY_START\"]/choice[4]/event/choice[2]/text"
 msgstr "Nichts tun."
 
 #: src-en/data/events_special_piracy.xml.append:257
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SLAVER_FRIENDLY_START\"]/choice[@req=\"FEDERATION_DATABASE\"]/text"
 msgstr "[Förderation Datenbank] Was ist Tiiikaka?"
@@ -329,41 +350,49 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:334
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"SLAVER_OFFERS\"]/text"
 msgstr "Der Sklavenhändler begrüßt dich an Bord und zeigt dir seine ‘Waren‘."
 
 #: src-en/data/events_special_piracy.xml.append:336
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"SLAVER_OFFERS\"]/choice[1]/text"
 msgstr "Kaufe einen Sklaven."
 
 #: src-en/data/events_special_piracy.xml.append:338
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"SLAVER_OFFERS\"]/choice[1]/event/text"
 msgstr "\"Ein großartiger Kauf. Mögen sie dir gute Dienste leisten, Kapitän...\""
 
 #: src-en/data/events_special_piracy.xml.append:344
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"SLAVER_OFFERS\"]/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_piracy.xml.append:350
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"SLAVER_OFFERS\"]/choice[2]/text"
 msgstr "Kaufe einen Sklaven."
 
 #: src-en/data/events_special_piracy.xml.append:352
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"SLAVER_OFFERS\"]/choice[2]/event/text"
 msgstr "\"Ein großartiger Kauf. Mögen sie dir gute Dienste leisten, Kapitän...\""
 
 #: src-en/data/events_special_piracy.xml.append:358
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"SLAVER_OFFERS\"]/choice[2]/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_piracy.xml.append:364
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"SLAVER_OFFERS\"]/choice[@req=\"rep_comb_slaver\"]/text"
 msgstr "[Ansehen: 1+] Kaufe einen 'hochwertigen' Sklaven."
@@ -374,6 +403,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:372
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"SLAVER_OFFERS\"]/choice[@req=\"rep_comb_slaver\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -389,6 +419,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:386
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"SLAVER_OFFERS\"]/choice[@req=\"SLAVER_REP_2_OFFER\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -404,6 +435,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:396
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"SLAVER_OFFERS\"]/choice[@req=\"SLAVER_REP_3_OFFER\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -431,21 +463,25 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:451
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"SLAVER_OFFERS\"]/choice[6]/text"
 msgstr "Doch nicht."
 
 #: src-en/data/events_special_piracy.xml.append:453
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"SLAVER_OFFERS\"]/choice[6]/event/text"
 msgstr "Du bist nicht an ihren Bereich des Handels interessiert."
 
 #: src-en/data/events_special_piracy.xml.append:455
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"SLAVER_OFFERS\"]/choice[6]/event/choice[1]/text"
 msgstr "Tue etwas an Bord des Schiffs."
 
 #: src-en/data/events_special_piracy.xml.append:459
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"SLAVER_OFFERS\"]/choice[6]/event/choice[2]/text"
 msgstr "Nichts tun."
@@ -471,6 +507,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:486
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SLAVER_SELL_CREW\"]/choice[@req=\"human\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -491,6 +528,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:503
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SLAVER_SELL_CREW\"]/choice[@req=\"LIST_CREW_MEDIC\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -511,6 +549,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:520
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SLAVER_SELL_CREW\"]/choice[@req=\"PIP_LIST_CREW_ENGINEER_EASTER\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -531,6 +570,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:537
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SLAVER_SELL_CREW\"]/choice[@req=\"engi\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -551,6 +591,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:554
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SLAVER_SELL_CREW\"]/choice[@req=\"LIST_VARIANT_SEPARATIST\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -571,6 +612,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:571
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SLAVER_SELL_CREW\"]/choice[@req=\"zoltan\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -591,6 +633,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:588
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SLAVER_SELL_CREW\"]/choice[@req=\"zoltan_monk\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -611,6 +654,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:605
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SLAVER_SELL_CREW\"]/choice[@req=\"zoltan_devotee\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -631,6 +675,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:622
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SLAVER_SELL_CREW\"]/choice[@req=\"zoltan_osmian\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -651,6 +696,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:639
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SLAVER_SELL_CREW\"]/choice[@req=\"orchid\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -671,6 +717,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:656
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SLAVER_SELL_CREW\"]/choice[@req=\"orchid_caretaker\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -691,6 +738,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:673
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SLAVER_SELL_CREW\"]/choice[@req=\"orchid_vampweed\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -711,6 +759,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:690
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SLAVER_SELL_CREW\"]/choice[@req=\"shell\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -731,6 +780,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:707
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SLAVER_SELL_CREW\"]/choice[@req=\"shell_scientist\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -751,6 +801,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:724
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SLAVER_SELL_CREW\"]/choice[@req=\"shell_mechanic\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -771,6 +822,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:741
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SLAVER_SELL_CREW\"]/choice[@req=\"shell_guardian\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -791,6 +843,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:758
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SLAVER_SELL_CREW\"]/choice[@req=\"mantis\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -811,6 +864,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:775
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SLAVER_SELL_CREW\"]/choice[@req=\"mantis_free\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -831,6 +885,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:792
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SLAVER_SELL_CREW\"]/choice[@req=\"PIP_LIST_CREW_ROCK_EASTER\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -851,6 +906,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:809
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SLAVER_SELL_CREW\"]/choice[@req=\"rock_outcast\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -871,6 +927,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:826
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SLAVER_SELL_CREW\"]/choice[@req=\"rock_commando\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -891,6 +948,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:843
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SLAVER_SELL_CREW\"]/choice[@req=\"rock_cultist\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -911,6 +969,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:860
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SLAVER_SELL_CREW\"]/choice[@req=\"crystal\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -931,6 +990,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:877
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SLAVER_SELL_CREW\"]/choice[@req=\"crystal_liberator\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -951,6 +1011,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:894
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SLAVER_SELL_CREW\"]/choice[@req=\"slug\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -971,6 +1032,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:911
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SLAVER_SELL_CREW\"]/choice[@req=\"LIST_VARIANT_HEKTAR\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -991,6 +1053,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:928
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SLAVER_SELL_CREW\"]/choice[@req=\"slug_clansman\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1011,6 +1074,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:945
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SLAVER_SELL_CREW\"]/choice[@req=\"leech\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1031,6 +1095,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:962
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SLAVER_SELL_CREW\"]/choice[@req=\"phantom\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1051,6 +1116,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:979
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SLAVER_SELL_CREW\"]/choice[@req=\"phantom_goul\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1071,6 +1137,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:996
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SLAVER_SELL_CREW\"]/choice[@req=\"phantom_mare\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1091,6 +1158,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:1013
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SLAVER_SELL_CREW\"]/choice[@req=\"phantom_wraith\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1111,6 +1179,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:1030
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SLAVER_SELL_CREW\"]/choice[@req=\"lanius\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1131,6 +1200,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:1047
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SLAVER_SELL_CREW\"]/choice[@req=\"lanius_augmented\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1151,6 +1221,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:1064
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SLAVER_SELL_CREW\"]/choice[@req=\"human_soldier\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1171,6 +1242,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:1081
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SLAVER_SELL_CREW\"]/choice[@req=\"human_mfk\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1191,6 +1263,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:1098
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SLAVER_SELL_CREW\"]/choice[@req=\"human_legion\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1211,6 +1284,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:1115
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SLAVER_SELL_CREW\"]/choice[@req=\"human_legion_pyro\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1231,6 +1305,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:1132
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SLAVER_SELL_CREW\"]/choice[@req=\"human_technician\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1251,6 +1326,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:1149
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SLAVER_SELL_CREW\"]/choice[@req=\"human_angel\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1271,6 +1347,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:1166
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SLAVER_SELL_CREW\"]/choice[@req=\"engi_defender\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1291,6 +1368,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:1183
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SLAVER_SELL_CREW\"]/choice[@req=\"zoltan_peacekeeper\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1311,6 +1389,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:1200
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SLAVER_SELL_CREW\"]/choice[@req=\"zoltan_martyr\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1331,6 +1410,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:1217
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SLAVER_SELL_CREW\"]/choice[@req=\"orchid_praetor\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1351,6 +1431,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:1234
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SLAVER_SELL_CREW\"]/choice[@req=\"orchid_cultivator\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1371,6 +1452,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:1251
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SLAVER_SELL_CREW\"]/choice[@req=\"mantis_suzerain\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1391,6 +1473,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:1268
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SLAVER_SELL_CREW\"]/choice[@req=\"mantis_warlord\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1411,6 +1494,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:1285
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SLAVER_SELL_CREW\"]/choice[@req=\"mantis_bishop\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1431,6 +1515,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:1302
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SLAVER_SELL_CREW\"]/choice[@req=\"rock_crusader\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1451,6 +1536,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:1319
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SLAVER_SELL_CREW\"]/choice[@req=\"rock_paladin\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1471,6 +1557,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:1336
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SLAVER_SELL_CREW\"]/choice[@req=\"crystal_sentinel\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1491,6 +1578,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:1353
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SLAVER_SELL_CREW\"]/choice[@req=\"shell_radiant\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1511,6 +1599,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:1370
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SLAVER_SELL_CREW\"]/choice[@req=\"leech_ampere\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1531,6 +1620,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:1387
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SLAVER_SELL_CREW\"]/choice[@req=\"slug_saboteur\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1551,6 +1641,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:1404
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SLAVER_SELL_CREW\"]/choice[@req=\"slug_ranger\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1571,6 +1662,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:1421
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SLAVER_SELL_CREW\"]/choice[@req=\"slug_knight\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1591,6 +1683,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:1438
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SLAVER_SELL_CREW\"]/choice[@req=\"phantom_alpha\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1611,6 +1704,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:1455
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SLAVER_SELL_CREW\"]/choice[@req=\"phantom_goul_alpha\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1631,6 +1725,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:1472
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SLAVER_SELL_CREW\"]/choice[@req=\"phantom_mare_alpha\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1651,6 +1746,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:1489
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SLAVER_SELL_CREW\"]/choice[@req=\"phantom_wraith_alpha\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1671,6 +1767,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:1506
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SLAVER_SELL_CREW\"]/choice[@req=\"lanius_welder\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1691,6 +1788,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:1523
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SLAVER_SELL_CREW\"]/choice[@req=\"spider_hatch\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1711,6 +1809,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:1540
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SLAVER_SELL_CREW\"]/choice[@req=\"spider\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1731,6 +1830,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:1557
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SLAVER_SELL_CREW\"]/choice[@req=\"spider_weaver\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1751,6 +1851,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:1574
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SLAVER_SELL_CREW\"]/choice[@req=\"pony\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1771,6 +1872,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:1591
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SLAVER_SELL_CREW\"]/choice[@req=\"pony_tamed\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1791,6 +1893,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:1608
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SLAVER_SELL_CREW\"]/choice[@req=\"lizard\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1811,6 +1914,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:1625
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SLAVER_SELL_CREW\"]/choice[@req=\"LIST_CREW_COGNITIVE\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1831,6 +1935,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:1642
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SLAVER_SELL_CREW\"]/choice[@req=\"LIST_CREW_RCOGNITIVE\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1851,6 +1956,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:1659
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SLAVER_SELL_CREW\"]/choice[@req=\"obelisk\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1871,6 +1977,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:1676
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SLAVER_SELL_CREW\"]/choice[@req=\"obelisk_royal\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1891,6 +1998,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:1693
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SLAVER_SELL_CREW\"]/choice[@req=\"PIP_LIST_CHECKCREW_MORPH\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1911,6 +2019,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:1710
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SLAVER_SELL_CREW\"]/choice[@req=\"LIST_CHECKCREW_TECHO\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1931,6 +2040,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:1727
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SLAVER_SELL_CREW\"]/choice[@req=\"LIST_CHECKCREW_GOLD\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1951,6 +2061,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:1744
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SLAVER_SELL_CREW\"]/choice[@req=\"siren\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1971,6 +2082,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:1761
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SLAVER_SELL_CREW\"]/choice[@req=\"siren_harpy\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1986,6 +2098,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:1771
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SLAVER_SELL_CREW\"]/choice[@req=\"LIST_CREW_UNIQUE\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -2001,6 +2114,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:1795
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_MARKET_COORDINATES_SLAVER\"]/choice/text"
 msgstr "Fortfahren..."
@@ -2011,11 +2125,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:1804
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"SLAVER_SPECIAL_STORES_BASIC\"]/choice[1]/text"
 msgstr "Tue etwas an Bord des Schiffs."
 
 #: src-en/data/events_special_piracy.xml.append:1808
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"SLAVER_SPECIAL_STORES_BASIC\"]/choice[2]/text"
 msgstr "Nichts tun."
@@ -2066,11 +2182,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:1863
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"SLAVER_SPECIAL_STORE_SELITE\"]/choice[1]/text"
 msgstr "Tue etwas an Bord des Schiffs."
 
 #: src-en/data/events_special_piracy.xml.append:1867
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"SLAVER_SPECIAL_STORE_SELITE\"]/choice[2]/text"
 msgstr "Nichts tun."
@@ -2081,11 +2199,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:1876
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"SLAVER_SPECIAL_STORE_AUGMENTS\"]/choice[1]/text"
 msgstr "Tue etwas an Bord des Schiffs."
 
 #: src-en/data/events_special_piracy.xml.append:1880
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"SLAVER_SPECIAL_STORE_AUGMENTS\"]/choice[2]/text"
 msgstr "Nichts tun."
@@ -2096,11 +2216,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:1889
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"SLAVER_SPECIAL_STORE_SHIPBOARD\"]/choice[1]/text"
 msgstr "Tue etwas an Bord des Schiffs."
 
 #: src-en/data/events_special_piracy.xml.append:1893
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"SLAVER_SPECIAL_STORE_SHIPBOARD\"]/choice[2]/text"
 msgstr "Nichts tun."
@@ -2111,11 +2233,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:1902
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"SLAVER_SPECIAL_STORE_FIGHTER\"]/choice[1]/text"
 msgstr "Tue etwas an Bord des Schiffs."
 
 #: src-en/data/events_special_piracy.xml.append:1906
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"SLAVER_SPECIAL_STORE_FIGHTER\"]/choice[2]/text"
 msgstr "Nichts tun."
@@ -2126,11 +2250,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:1915
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"SLAVER_SPECIAL_STORE_DISRUPTOR\"]/choice[1]/text"
 msgstr "Tue etwas an Bord des Schiffs."
 
 #: src-en/data/events_special_piracy.xml.append:1919
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"SLAVER_SPECIAL_STORE_DISRUPTOR\"]/choice[2]/text"
 msgstr "Nichts tun."
@@ -2141,11 +2267,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:1928
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"SLAVER_SPECIAL_STORE_ELITE\"]/choice[1]/text"
 msgstr "Tue etwas an Bord des Schiffs."
 
 #: src-en/data/events_special_piracy.xml.append:1932
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"SLAVER_SPECIAL_STORE_ELITE\"]/choice[2]/text"
 msgstr "Nichts tun."
@@ -2156,11 +2284,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:1941
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"SLAVER_SPECIAL_STORE_ANAEROBIC\"]/choice[1]/text"
 msgstr "Tue etwas an Bord des Schiffs."
 
 #: src-en/data/events_special_piracy.xml.append:1945
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"SLAVER_SPECIAL_STORE_ANAEROBIC\"]/choice[2]/text"
 msgstr "Nichts tun."
@@ -2178,36 +2308,42 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:2108
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//mod:findName[@name=\"SLAVER_CHOICE\"]/mod-"
 "append:choice/event/choice[1]/text"
 msgstr "Kaufe einen Sklaven."
 
 #: src-en/data/events_special_piracy.xml.append:2110
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//mod:findName[@name=\"SLAVER_CHOICE\"]/mod-"
 "append:choice/event/choice[1]/event/text"
 msgstr "\"Ein großartiger Kauf. Mögen sie dir gute Dienste leisten, Kapitän...\""
 
 #: src-en/data/events_special_piracy.xml.append:2116
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//mod:findName[@name=\"SLAVER_CHOICE\"]/mod-"
 "append:choice/event/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_piracy.xml.append:2122
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//mod:findName[@name=\"SLAVER_CHOICE\"]/mod-"
 "append:choice/event/choice[2]/text"
 msgstr "Kaufe einen Sklaven."
 
 #: src-en/data/events_special_piracy.xml.append:2124
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//mod:findName[@name=\"SLAVER_CHOICE\"]/mod-"
 "append:choice/event/choice[2]/event/text"
 msgstr "\"Ein großartiger Kauf. Mögen sie dir gute Dienste leisten, Kapitän...\""
 
 #: src-en/data/events_special_piracy.xml.append:2130
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//mod:findName[@name=\"SLAVER_CHOICE\"]/mod-"
 "append:choice/event/choice[2]/event/choice/text"
@@ -2226,6 +2362,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:2144
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//mod:findName[@name=\"SLAVER_CHOICE\"]/mod-"
 "append:choice/event/choice[3]/event/choice/text"
@@ -2244,6 +2381,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:2158
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//mod:findName[@name=\"SLAVER_CHOICE\"]/mod-"
 "append:choice/event/choice[4]/event/choice/text"
@@ -2262,23 +2400,27 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:2168
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//mod:findName[@name=\"SLAVER_CHOICE\"]/mod-"
 "append:choice/event/choice[5]/event/choice[1]/text"
 msgstr "Tue etwas an Bord des Schiffs."
 
 #: src-en/data/events_special_piracy.xml.append:2172
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//mod:findName[@name=\"SLAVER_CHOICE\"]/mod-"
 "append:choice/event/choice[5]/event/choice[2]/text"
 msgstr "Nichts tun."
 
 #: src-en/data/events_special_piracy.xml.append:2205
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$/dummyroot/FTL/event[@name=\"MERCENARY_FRIENDLY\"]/choice[1]/text"
 msgstr "Sieh an, was sie anbieten."
 
 #: src-en/data/events_special_piracy.xml.append:2209
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$/dummyroot/FTL/event[@name=\"MERCENARY_FRIENDLY\"]/choice[2]/text"
 msgstr "Greife die Söldner an."
@@ -2289,31 +2431,37 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:2214
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$/dummyroot/FTL/event[@name=\"MERCENARY_FRIENDLY\"]/choice[2]/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_piracy.xml.append:2220
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$/dummyroot/FTL/event[@name=\"MERCENARY_FRIENDLY\"]/choice[3]/text"
 msgstr "Ignoriere den Söldner und setze deinen Weg fort."
 
 #: src-en/data/events_special_piracy.xml.append:2222
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$/dummyroot/FTL/event[@name=\"MERCENARY_FRIENDLY\"]/choice[3]/event/text"
 msgstr "Du bist nicht an Söldnern interessiert."
 
 #: src-en/data/events_special_piracy.xml.append:2224
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$/dummyroot/FTL/event[@name=\"MERCENARY_FRIENDLY\"]/choice[3]/event/choice[1]/text"
 msgstr "Tue etwas an Bord des Schiffs."
 
 #: src-en/data/events_special_piracy.xml.append:2228
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$/dummyroot/FTL/event[@name=\"MERCENARY_FRIENDLY\"]/choice[3]/event/choice[2]/text"
 msgstr "Nichts tun."
 
 #: src-en/data/events_special_piracy.xml.append:2234
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$/dummyroot/FTL/event[@name=\"MERCENARY_FRIENDLY\"]/choice[@req=\"FEDERATION_DATABASE\"]/text"
 msgstr "[Förderation Datenbank] Was ist das Syndicate?"
@@ -2421,11 +2569,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:2314
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_MERCENARY_FRIENDLY_START\"]/choice[1]/text"
 msgstr "Sieh an, was sie anbieten."
 
 #: src-en/data/events_special_piracy.xml.append:2318
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_MERCENARY_FRIENDLY_START\"]/choice[2]/text"
 msgstr "Greife die Söldner an."
@@ -2436,31 +2586,37 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:2323
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_MERCENARY_FRIENDLY_START\"]/choice[2]/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_piracy.xml.append:2329
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_MERCENARY_FRIENDLY_START\"]/choice[3]/text"
 msgstr "Ignoriere den Söldner und setze deinen Weg fort."
 
 #: src-en/data/events_special_piracy.xml.append:2331
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_MERCENARY_FRIENDLY_START\"]/choice[3]/event/text"
 msgstr "Du bist nicht an Söldnern interessiert."
 
 #: src-en/data/events_special_piracy.xml.append:2333
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_MERCENARY_FRIENDLY_START\"]/choice[3]/event/choice[1]/text"
 msgstr "Tue etwas an Bord des Schiffs."
 
 #: src-en/data/events_special_piracy.xml.append:2337
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_MERCENARY_FRIENDLY_START\"]/choice[3]/event/choice[2]/text"
 msgstr "Nichts tun."
 
 #: src-en/data/events_special_piracy.xml.append:2343
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_MERCENARY_FRIENDLY_START\"]/choice[@req=\"FEDERATION_DATABASE\"]/text"
 msgstr "[Förderation Datenbank] Was ist das Syndicate?"
@@ -2568,6 +2724,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:2419
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"MERCENARY_OFFERS\"]/text"
 msgstr "Der Söldner grinst und zählt die verschiedenen Dienstleistungen auf, die er anbieten kann."
@@ -2578,61 +2735,73 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:2426
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"MERCENARY_OFFERS\"]/choice[2]/text"
 msgstr "Heuere die Söldner an, um die Rebellen zu verlangsamen."
 
 #: src-en/data/events_special_piracy.xml.append:2428
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"MERCENARY_OFFERS\"]/choice[2]/event/text"
 msgstr "Als der Söldner den Schrott gezählt hat, nickt er zustimmend. \"Du bist der Boss! Ich mache mich dann direkt auf den Weg...\""
 
 #: src-en/data/events_special_piracy.xml.append:2434
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"MERCENARY_OFFERS\"]/choice[2]/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_piracy.xml.append:2440
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"MERCENARY_OFFERS\"]/choice[3]/text"
 msgstr "Beauftrage den Söldner mit der Erkundung des Sektors."
 
 #: src-en/data/events_special_piracy.xml.append:2442
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"MERCENARY_OFFERS\"]/choice[3]/event/text"
 msgstr "Als der Söldner den Schrott gezählt hat, nickt er zustimmend. \"Du bist der Boss! Ich mache mich dann direkt auf den Weg...\""
 
 #: src-en/data/events_special_piracy.xml.append:2448
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"MERCENARY_OFFERS\"]/choice[3]/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_piracy.xml.append:2455
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"MERCENARY_OFFERS\"]/choice[4]/text"
 msgstr "Heuere die Söldner an, um die Rebellen zu verlangsamen."
 
 #: src-en/data/events_special_piracy.xml.append:2457
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"MERCENARY_OFFERS\"]/choice[4]/event/text"
 msgstr "Als der Söldner den Schrott gezählt hat, nickt er zustimmend. \"Du bist der Boss! Ich mache mich dann direkt auf den Weg...\""
 
 #: src-en/data/events_special_piracy.xml.append:2463
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"MERCENARY_OFFERS\"]/choice[4]/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_piracy.xml.append:2469
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"MERCENARY_OFFERS\"]/choice[5]/text"
 msgstr "Beauftrage den Söldner mit der Erkundung des Sektors."
 
 #: src-en/data/events_special_piracy.xml.append:2471
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"MERCENARY_OFFERS\"]/choice[5]/event/text"
 msgstr "Als der Söldner den Schrott gezählt hat, nickt er zustimmend. \"Du bist der Boss! Ich mache mich dann direkt auf den Weg...\""
 
 #: src-en/data/events_special_piracy.xml.append:2477
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"MERCENARY_OFFERS\"]/choice[5]/event/choice/text"
 msgstr "Fortfahren..."
@@ -2643,11 +2812,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:2486
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"MERCENARY_OFFERS\"]/choice[@req=\"MERCENARY_REP_2_OFFER\"]/event/text"
 msgstr "Als der Söldner den Schrott gezählt hat, nickt er zustimmend. \"Du bist der Boss! Ich mache mich dann direkt auf den Weg...\""
 
 #: src-en/data/events_special_piracy.xml.append:2493
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"MERCENARY_OFFERS\"]/choice[@req=\"MERCENARY_REP_2_OFFER\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -2663,6 +2834,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:2507
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"MERCENARY_OFFERS\"]/choice[@req=\"MERCENARY_REP_3_OFFER\"]/event/choice[@req=\"loc_merc_premium\""
 " and @lvl=\"0\"]/text"
@@ -2674,31 +2846,37 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:2518
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"MERCENARY_PREMIUM_INTRO_FIRST\"]/choice[1]/text"
 msgstr "Heuere die Söldner an, um die Rebellen zu verlangsamen."
 
 #: src-en/data/events_special_piracy.xml.append:2520
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"MERCENARY_PREMIUM_INTRO_FIRST\"]/choice[1]/event/text"
 msgstr "Als der Söldner den Schrott gezählt hat, nickt er zustimmend. \"Du bist der Boss! Ich mache mich dann direkt auf den Weg...\""
 
 #: src-en/data/events_special_piracy.xml.append:2526
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"MERCENARY_PREMIUM_INTRO_FIRST\"]/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_piracy.xml.append:2532
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"MERCENARY_PREMIUM_INTRO_FIRST\"]/choice[2]/text"
 msgstr "Beauftrage den Söldner mit der Erkundung des Sektors."
 
 #: src-en/data/events_special_piracy.xml.append:2534
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"MERCENARY_PREMIUM_INTRO_FIRST\"]/choice[2]/event/text"
 msgstr "Als der Söldner den Schrott gezählt hat, nickt er zustimmend. \"Du bist der Boss! Ich mache mich dann direkt auf den Weg...\""
 
 #: src-en/data/events_special_piracy.xml.append:2540
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"MERCENARY_PREMIUM_INTRO_FIRST\"]/choice[2]/event/choice/text"
 msgstr "Fortfahren..."
@@ -2709,11 +2887,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:2548
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"MERCENARY_PREMIUM_INTRO_FIRST\"]/choice[3]/event/text"
 msgstr "Als der Söldner den Schrott gezählt hat, nickt er zustimmend. \"Du bist der Boss! Ich mache mich dann direkt auf den Weg...\""
 
 #: src-en/data/events_special_piracy.xml.append:2555
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"MERCENARY_PREMIUM_INTRO_FIRST\"]/choice[3]/event/choice/text"
 msgstr "Fortfahren..."
@@ -2755,6 +2935,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:2585
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"MERCENARY_PREMIUM_INTRO_FIRST\"]/choice[@req=\"loc_merc_transmitter\""
 " and @lvl=\"0\"]/event/choice/text"
@@ -2767,6 +2948,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:2595
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"MERCENARY_PREMIUM_INTRO_FIRST\"]/choice[10]/text"
 msgstr "Doch nicht."
@@ -2777,16 +2959,19 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:2599
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"MERCENARY_PREMIUM_INTRO_FIRST\"]/choice[10]/event/choice[1]/text"
 msgstr "Tue etwas an Bord des Schiffs."
 
 #: src-en/data/events_special_piracy.xml.append:2603
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"MERCENARY_PREMIUM_INTRO_FIRST\"]/choice[10]/event/choice[2]/text"
 msgstr "Nichts tun."
 
 #: src-en/data/events_special_piracy.xml.append:2611
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"MERCENARY_OFFERS\"]/choice[@req=\"MERCENARY_REP_3_OFFER\"]/event/choice[@req=\"loc_merc_premium\""
 " and @lvl=\"1\"]/text"
@@ -2798,31 +2983,37 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:2617
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"MERCENARY_PREMIUM_INTRO\"]/choice[1]/text"
 msgstr "Heuere die Söldner an, um die Rebellen zu verlangsamen."
 
 #: src-en/data/events_special_piracy.xml.append:2619
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"MERCENARY_PREMIUM_INTRO\"]/choice[1]/event/text"
 msgstr "Als der Söldner den Schrott gezählt hat, nickt er zustimmend. \"Du bist der Boss! Ich mache mich dann direkt auf den Weg...\""
 
 #: src-en/data/events_special_piracy.xml.append:2625
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"MERCENARY_PREMIUM_INTRO\"]/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_piracy.xml.append:2631
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"MERCENARY_PREMIUM_INTRO\"]/choice[2]/text"
 msgstr "Beauftrage den Söldner mit der Erkundung des Sektors."
 
 #: src-en/data/events_special_piracy.xml.append:2633
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"MERCENARY_PREMIUM_INTRO\"]/choice[2]/event/text"
 msgstr "Als der Söldner den Schrott gezählt hat, nickt er zustimmend. \"Du bist der Boss! Ich mache mich dann direkt auf den Weg...\""
 
 #: src-en/data/events_special_piracy.xml.append:2639
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"MERCENARY_PREMIUM_INTRO\"]/choice[2]/event/choice/text"
 msgstr "Fortfahren..."
@@ -2833,11 +3024,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:2647
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"MERCENARY_PREMIUM_INTRO\"]/choice[3]/event/text"
 msgstr "Als der Söldner den Schrott gezählt hat, nickt er zustimmend. \"Du bist der Boss! Ich mache mich dann direkt auf den Weg...\""
 
 #: src-en/data/events_special_piracy.xml.append:2654
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"MERCENARY_PREMIUM_INTRO\"]/choice[3]/event/choice/text"
 msgstr "Fortfahren..."
@@ -2879,6 +3072,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:2684
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"MERCENARY_PREMIUM_INTRO\"]/choice[@req=\"loc_merc_transmitter\""
 " and @lvl=\"0\"]/event/choice/text"
@@ -2891,6 +3085,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:2694
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"MERCENARY_PREMIUM_INTRO\"]/choice[10]/text"
 msgstr "Doch nicht."
@@ -2901,11 +3096,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:2698
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"MERCENARY_PREMIUM_INTRO\"]/choice[10]/event/choice[1]/text"
 msgstr "Tue etwas an Bord des Schiffs."
 
 #: src-en/data/events_special_piracy.xml.append:2702
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"MERCENARY_PREMIUM_INTRO\"]/choice[10]/event/choice[2]/text"
 msgstr "Nichts tun."
@@ -2916,21 +3113,25 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:2716
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"MERCENARY_OFFERS\"]/choice[8]/text"
 msgstr "Doch nicht."
 
 #: src-en/data/events_special_piracy.xml.append:2718
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"MERCENARY_OFFERS\"]/choice[8]/event/text"
 msgstr "Du bist nicht an ihren Bereich des Handels interessiert."
 
 #: src-en/data/events_special_piracy.xml.append:2720
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"MERCENARY_OFFERS\"]/choice[8]/event/choice[1]/text"
 msgstr "Tue etwas an Bord des Schiffs."
 
 #: src-en/data/events_special_piracy.xml.append:2724
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"MERCENARY_OFFERS\"]/choice[8]/event/choice[2]/text"
 msgstr "Nichts tun."
@@ -2941,12 +3142,14 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:2742
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_MARKET_COORDINATES_MERCENARY\"]/choice[@req=\"loc_merc_premium\""
 " and @lvl=\"0\"]/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_piracy.xml.append:2746
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_MARKET_COORDINATES_MERCENARY\"]/choice[@req=\"loc_merc_premium\""
 " and @lvl=\"1\"]/text"
@@ -2958,12 +3161,14 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:2754
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$/dummyroot/FTL/event[@name=\"PIP_MERCENARY_PEAK_OFFERS_GOTCOORDS\"]/choice[@req=\"loc_merc_premium\""
 " and @lvl=\"0\"]/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_piracy.xml.append:2758
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$/dummyroot/FTL/event[@name=\"PIP_MERCENARY_PEAK_OFFERS_GOTCOORDS\"]/choice[@req=\"loc_merc_premium\""
 " and @lvl=\"1\"]/text"
@@ -2975,12 +3180,14 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:2766
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$/dummyroot/FTL/event[@name=\"PIP_MERCENARY_PEAK_OFFERS_BEENTOMARKET\"]/choice[@req=\"loc_merc_premium\""
 " and @lvl=\"0\"]/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_piracy.xml.append:2770
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$/dummyroot/FTL/event[@name=\"PIP_MERCENARY_PEAK_OFFERS_BEENTOMARKET\"]/choice[@req=\"loc_merc_premium\""
 " and @lvl=\"1\"]/text"
@@ -2999,36 +3206,42 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:3080
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//mod:findName[@name=\"MERCENARY_CHOICE\"]/mod-"
 "append:choice/event/choice[1]/text"
 msgstr "Heuere die Söldner an, um die Rebellen zu verlangsamen."
 
 #: src-en/data/events_special_piracy.xml.append:3082
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//mod:findName[@name=\"MERCENARY_CHOICE\"]/mod-"
 "append:choice/event/choice[1]/event/text"
 msgstr "Als der Söldner den Schrott gezählt hat, nickt er zustimmend. \"Du bist der Boss! Ich mache mich dann direkt auf den Weg...\""
 
 #: src-en/data/events_special_piracy.xml.append:3088
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//mod:findName[@name=\"MERCENARY_CHOICE\"]/mod-"
 "append:choice/event/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_piracy.xml.append:3094
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//mod:findName[@name=\"MERCENARY_CHOICE\"]/mod-"
 "append:choice/event/choice[2]/text"
 msgstr "Beauftrage den Söldner mit der Erkundung des Sektors."
 
 #: src-en/data/events_special_piracy.xml.append:3096
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//mod:findName[@name=\"MERCENARY_CHOICE\"]/mod-"
 "append:choice/event/choice[2]/event/text"
 msgstr "Als der Söldner den Schrott gezählt hat, nickt er zustimmend. \"Du bist der Boss! Ich mache mich dann direkt auf den Weg...\""
 
 #: src-en/data/events_special_piracy.xml.append:3102
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//mod:findName[@name=\"MERCENARY_CHOICE\"]/mod-"
 "append:choice/event/choice[2]/event/choice/text"
@@ -3041,18 +3254,21 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:3110
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//mod:findName[@name=\"MERCENARY_CHOICE\"]/mod-"
 "append:choice/event/choice[3]/event/text"
 msgstr "Als der Söldner den Schrott gezählt hat, nickt er zustimmend. \"Du bist der Boss! Ich mache mich dann direkt auf den Weg...\""
 
 #: src-en/data/events_special_piracy.xml.append:3117
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//mod:findName[@name=\"MERCENARY_CHOICE\"]/mod-"
 "append:choice/event/choice[3]/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_piracy.xml.append:3123
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//mod:findName[@name=\"MERCENARY_CHOICE\"]/mod-"
 "append:choice/event/choice[4]/text"
@@ -3065,58 +3281,69 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:3127
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//mod:findName[@name=\"MERCENARY_CHOICE\"]/mod-"
 "append:choice/event/choice[4]/event/choice[1]/text"
 msgstr "Tue etwas an Bord des Schiffs."
 
 #: src-en/data/events_special_piracy.xml.append:3131
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//mod:findName[@name=\"MERCENARY_CHOICE\"]/mod-"
 "append:choice/event/choice[4]/event/choice[2]/text"
 msgstr "Nichts tun."
 
 #: src-en/data/events_special_piracy.xml.append:3165
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$/dummyroot/FTL/event[@name=\"SMUGGLER_FRIENDLY\"]/choice[1]/text"
 msgstr "Sieh an, was sie anbieten."
 
 #: src-en/data/events_special_piracy.xml.append:3169
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$/dummyroot/FTL/event[@name=\"SMUGGLER_FRIENDLY\"]/choice[2]/text"
 msgstr "Greife den Schmuggler an."
 
 #: src-en/data/events_special_piracy.xml.append:3171
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$/dummyroot/FTL/event[@name=\"SMUGGLER_FRIENDLY\"]/choice[2]/event/text"
 msgstr "Schmuggler sind in der Regel für ihre Militärgeschäfte bekannt, aber die Argeonn transportiert noch viel mehr. Wer weiß, welche Arten von schädlichen Gegenständen durch die Ladung dieses Schiffes in die Hände aller Arten von Übeltätern gelangt sind. Die einzige verantwortungsvolle Maßnahme ist es, diese Typen zur Strecke zu bringen."
 
 #: src-en/data/events_special_piracy.xml.append:3174
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$/dummyroot/FTL/event[@name=\"SMUGGLER_FRIENDLY\"]/choice[2]/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_piracy.xml.append:3180
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$/dummyroot/FTL/event[@name=\"SMUGGLER_FRIENDLY\"]/choice[3]/text"
 msgstr "Ignoriere den Schmuggler und setzen deinen Weg fort."
 
 #: src-en/data/events_special_piracy.xml.append:3182
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$/dummyroot/FTL/event[@name=\"SMUGGLER_FRIENDLY\"]/choice[3]/event/text"
 msgstr "Du bist nicht an Schmugglern interessiert."
 
 #: src-en/data/events_special_piracy.xml.append:3184
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$/dummyroot/FTL/event[@name=\"SMUGGLER_FRIENDLY\"]/choice[3]/event/choice[1]/text"
 msgstr "Tue etwas an Bord des Schiffs."
 
 #: src-en/data/events_special_piracy.xml.append:3188
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$/dummyroot/FTL/event[@name=\"SMUGGLER_FRIENDLY\"]/choice[3]/event/choice[2]/text"
 msgstr "Nichts tun."
 
 #: src-en/data/events_special_piracy.xml.append:3194
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$/dummyroot/FTL/event[@name=\"SMUGGLER_FRIENDLY\"]/choice[@req=\"FEDERATION_DATABASE\"]/text"
 msgstr "[Föderation Datenbank] Was ist Argeonn?"
@@ -3224,46 +3451,55 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:3273
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_FRIENDLY_START\"]/choice[1]/text"
 msgstr "Sieh an, was sie anbieten."
 
 #: src-en/data/events_special_piracy.xml.append:3277
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_FRIENDLY_START\"]/choice[2]/text"
 msgstr "Greife den Schmuggler an."
 
 #: src-en/data/events_special_piracy.xml.append:3279
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_FRIENDLY_START\"]/choice[2]/event/text"
 msgstr "Schmuggler sind in der Regel für ihre Militärgeschäfte bekannt, aber die Argeonn transportiert noch viel mehr. Wer weiß, welche Arten von schädlichen Gegenständen durch die Ladung dieses Schiffes in die Hände aller Arten von Übeltätern gelangt sind. Die einzige verantwortungsvolle Maßnahme ist es, diese Typen zur Strecke zu bringen."
 
 #: src-en/data/events_special_piracy.xml.append:3282
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_FRIENDLY_START\"]/choice[2]/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_piracy.xml.append:3288
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_FRIENDLY_START\"]/choice[3]/text"
 msgstr "Ignoriere den Schmuggler und setzen deinen Weg fort."
 
 #: src-en/data/events_special_piracy.xml.append:3290
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_FRIENDLY_START\"]/choice[3]/event/text"
 msgstr "Du bist nicht an Schmugglern interessiert."
 
 #: src-en/data/events_special_piracy.xml.append:3292
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_FRIENDLY_START\"]/choice[3]/event/choice[1]/text"
 msgstr "Tue etwas an Bord des Schiffs."
 
 #: src-en/data/events_special_piracy.xml.append:3296
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_FRIENDLY_START\"]/choice[3]/event/choice[2]/text"
 msgstr "Nichts tun."
 
 #: src-en/data/events_special_piracy.xml.append:3302
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_FRIENDLY_START\"]/choice[@req=\"FEDERATION_DATABASE\"]/text"
 msgstr "[Föderation Datenbank] Was ist Argeonn?"
@@ -3376,31 +3612,37 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:3380
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"SMUGGLER_OFFERS\"]/choice[1]/text"
 msgstr "Kaufe eine Waffe."
 
 #: src-en/data/events_special_piracy.xml.append:3382
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"SMUGGLER_OFFERS\"]/choice[1]/event/text"
 msgstr "\"Vielen Dank, dass du mir das abgenommen hast! Nur ein Ratschlag... versuche, dass die Behörden dich mit ihr für ein paar weitere Sprünge nicht sehen.\""
 
 #: src-en/data/events_special_piracy.xml.append:3388
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"SMUGGLER_OFFERS\"]/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_piracy.xml.append:3394
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"SMUGGLER_OFFERS\"]/choice[2]/text"
 msgstr "Kauf eine Drohne."
 
 #: src-en/data/events_special_piracy.xml.append:3396
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"SMUGGLER_OFFERS\"]/choice[2]/event/text"
 msgstr "\"Vielen Dank, dass du mir das abgenommen hast! Nur ein Ratschlag... versuche, dass die Behörden dich mit ihr für ein paar weitere Sprünge nicht sehen.\""
 
 #: src-en/data/events_special_piracy.xml.append:3402
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"SMUGGLER_OFFERS\"]/choice[2]/event/choice/text"
 msgstr "Fortfahren..."
@@ -3411,11 +3653,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:3410
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"SMUGGLER_OFFERS\"]/choice[@req=\"rep_comb_smuggler\"]/event/text"
 msgstr "\"Vielen Dank, dass du mir das abgenommen hast! Nur ein Ratschlag... versuche, dass die Behörden dich mit ihr für ein paar weitere Sprünge nicht sehen.\""
 
 #: src-en/data/events_special_piracy.xml.append:3416
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"SMUGGLER_OFFERS\"]/choice[@req=\"rep_comb_smuggler\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -3426,11 +3670,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:3424
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"SMUGGLER_OFFERS\"]/choice[@req=\"SMUGGLER_REP_2_OFFER\"]/event/text"
 msgstr "\"Vielen Dank, dass du mir das abgenommen hast! Nur ein Ratschlag... versuche, dass die Behörden dich mit ihr für ein paar weitere Sprünge nicht sehen.\""
 
 #: src-en/data/events_special_piracy.xml.append:3430
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"SMUGGLER_OFFERS\"]/choice[@req=\"SMUGGLER_REP_2_OFFER\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -3446,6 +3692,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:3440
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"SMUGGLER_OFFERS\"]/choice[@req=\"SMUGGLER_REP_3_OFFER\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -3456,6 +3703,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:3450
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"SMUGGLER_OFFERS\"]/choice[@req=\"SMUGGLER_REP_3_OFFER\"]/event/choice/event/choice[1]/text"
 msgstr "Sieh an, was sie anbieten."
@@ -3476,6 +3724,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:3463
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"SMUGGLER_OFFERS\"]/choice[@req=\"SMUGGLER_REP_3_OFFER\"]/event/choice/event/choice[3]/event/choice[1]/text"
 msgstr "Sieh an, was sie anbieten."
@@ -3486,21 +3735,25 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:3512
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"SMUGGLER_OFFERS\"]/choice[6]/text"
 msgstr "Doch nicht."
 
 #: src-en/data/events_special_piracy.xml.append:3514
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"SMUGGLER_OFFERS\"]/choice[6]/event/text"
 msgstr "Du bist nicht an ihren Bereich des Handels interessiert."
 
 #: src-en/data/events_special_piracy.xml.append:3516
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"SMUGGLER_OFFERS\"]/choice[6]/event/choice[1]/text"
 msgstr "Tue etwas an Bord des Schiffs."
 
 #: src-en/data/events_special_piracy.xml.append:3520
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"SMUGGLER_OFFERS\"]/choice[6]/event/choice[2]/text"
 msgstr "Nichts tun."
@@ -3511,6 +3764,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:3544
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_MARKET_COORDINATES_SMUGGLER\"]/choice/text"
 msgstr "Fortfahren..."
@@ -3531,6 +3785,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:3562
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"LASER_FROST_2_PLAYER\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -3546,6 +3801,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:3576
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"MISSILES_PARTICLE_PLAYER\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -3561,6 +3817,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:3590
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"ION_STUN_CHARGEGUN_PLAYER\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -3576,6 +3833,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:3604
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"MISSILES_4_PLAYER\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -3591,6 +3849,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:3618
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"MISSILES_BURST_2_PLAYER\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -3606,6 +3865,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:3632
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"MISSILES_CLOAK_PLAYER\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -3621,6 +3881,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:3646
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"MISSILES_FIRE_PLAYER\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -3636,6 +3897,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:3660
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"BEAM_2_PLAYER\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -3651,6 +3913,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:3674
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"BEAM_FIRE_PLAYER\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -3666,6 +3929,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:3688
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"BEAM_GUILLOTINE_PLAYER\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -3681,6 +3945,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:3702
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"FOCUS_BIO_PLAYER\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -3696,6 +3961,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:3716
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"ENERGY_2_PLAYER\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -3711,6 +3977,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:3730
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"ENERGY_STUN_PLAYER\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -3726,6 +3993,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:3744
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"ENERGY_CHARGEGUN_PLAYER\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -3741,6 +4009,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:3758
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"SHOTGUN_2_PLAYER\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -3756,6 +4025,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:3772
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"SHOTGUN_TOXIC_PLAYER\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -3771,6 +4041,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:3786
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"BEAM_LONG_PLAYER\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -3786,6 +4057,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:3800
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"SHOTGUN_PLAYER\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -3801,6 +4073,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:3815
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"BA_LASER_ARTILLERY_2\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -3816,6 +4089,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:3825
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"HORSE_GUN\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -3831,6 +4105,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:3841
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"MISSILES_ROCK\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -3846,6 +4121,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:3855
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"LASER_BISHOP\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -3861,6 +4137,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:3869
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"ION_PIERCE_CHAIN\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -3876,6 +4153,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:3883
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"LASER_FIRE_SPECIAL\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -3891,6 +4169,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:3897
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"BOMB_CHERRI\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -3906,6 +4185,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:3911
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"LASER_CHAINGUN_GOLD\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -3921,6 +4201,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:3925
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"LASER_CHAINGUN_GOLD_PLAYER\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -3936,6 +4217,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:3939
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"SALT_LAUNCHER\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -3951,6 +4233,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:3953
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"MISSILES_ENERGY\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -3966,6 +4249,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:3967
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"SHOTGUN_GOLD\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -3981,6 +4265,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:3981
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"BEAM_SHELL\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -3996,6 +4281,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:3995
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"ZOLTAN_DELETER\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4011,6 +4297,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:4010
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"POWER_CORE\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4026,6 +4313,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:4024
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"SCANNER_RECON\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4041,6 +4329,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:4038
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"SCANNER_BAIT\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4056,6 +4345,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:4052
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"HARPOON_LAUNCHER\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4071,6 +4361,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:4067
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"LOOT_CIVILIAN_1\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4086,6 +4377,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:4081
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"LOOT_MILITIA_1\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4101,6 +4393,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:4095
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"LOOT_FEDERATION_1\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4116,6 +4409,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:4109
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"LOOT_COALITION_1\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4131,6 +4425,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:4123
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"LOOT_DUSKBRINGER_1\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4146,6 +4441,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:4137
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"LOOT_FREEMANTIS_1\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4161,6 +4457,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:4151
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"LOOT_LOSTSUN_1\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4176,6 +4473,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:4165
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"LOOT_LOSTSUN_2\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4191,6 +4489,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:4179
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"LOOT_MANTIS_1\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4206,6 +4505,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:4193
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"LOOT_MANTIS_2\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4221,6 +4521,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:4207
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"LOOT_REBEL_1\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4236,6 +4537,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:4221
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"LOOT_ROCK_1\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4251,6 +4553,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:4235
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"LOOT_ZOLTAN_1\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4266,6 +4569,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:4249
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"LOOT_ZOLTAN_2\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4281,6 +4585,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:4263
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"LOOT_SLUG_1\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4296,6 +4601,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:4277
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"LOOT_CLAN_1\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4311,6 +4617,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:4291
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"LOOT_KNIGHT_1\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4326,6 +4633,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:4305
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"LOOT_SHELL_1\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4341,6 +4649,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:4319
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"LOOT_LEECH_1\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4356,6 +4665,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:4333
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"LOOT_LANIUS_1\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4371,6 +4681,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:4347
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"LOOT_CULTIST_1\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4386,6 +4697,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:4361
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"LOOT_DYNASTY_1\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4401,6 +4713,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:4376
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"LOOT_MATH_1\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4416,6 +4729,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:4390
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"LOOT_MATH_2\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4431,6 +4745,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:4404
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"LOOT_MATH_3\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4446,6 +4761,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:4418
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"LOOT_MATH_4\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4461,6 +4777,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:4432
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"LOOT_MATH_5\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4476,6 +4793,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:4446
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"LOOT_MATH_6\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4491,6 +4809,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:4460
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"LOOT_MATH_7\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4506,6 +4825,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:4475
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"ZENITH_1\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4521,6 +4841,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:4489
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"LANCE_1\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4536,6 +4857,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:4503
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"BOMB_CLUSTER\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4551,6 +4873,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:4518
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"BEAM_BATTERY\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4566,6 +4889,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:4532
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"BEAM_BATTERY_CHAOS\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4581,6 +4905,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:4546
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"BEAM_ADAPT_3\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4596,6 +4921,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:4560
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"BEAM_ADAPT_3_CHAOS\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4611,6 +4937,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:4574
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"BIG_ION\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4626,6 +4953,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:4588
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"BIG_ION_CHAOS\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4641,6 +4969,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:4602
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"BOMB_CONSERVRECYCLER\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4656,6 +4985,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:4616
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"BOMB_CONSERVRECYCLER_CHAOS\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4671,6 +5001,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:4630
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"BOMB_DRAIN\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4686,6 +5017,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:4644
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"BOMB_DRAIN_CHAOS\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4701,6 +5033,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:4658
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"FROST_CHARGEGUN\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4716,6 +5049,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:4672
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"FROST_CHARGEGUN_CHAOS\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4731,6 +5065,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:4686
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"ION_CHAIN_CHARGEGUN\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4746,6 +5081,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:4700
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"ION_CHAIN_CHARGEGUN_CHAOS\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4761,6 +5097,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:4714
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"MISSILES_OBSIDIAN\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4776,6 +5113,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:4728
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"MISSILES_OBSIDIAN_CHAOS\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4791,6 +5129,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:4742
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"SNIPER\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4806,6 +5145,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:4756
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"SNIPER_CHAOS\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4821,6 +5161,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:4770
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"SHOTGUN_STEEL\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4836,6 +5177,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:4784
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"SHOTGUN_STEEL_CHAOS\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4851,6 +5193,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:4798
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"SLOTGUN\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4866,6 +5209,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:4812
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"SLOTGUN_CHAOS\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4881,6 +5225,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:4826
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"SHOTGUN_TOGGLE_FIRE\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4896,6 +5241,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:4840
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"SHOTGUN_TOGGLE_ION\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4911,6 +5257,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:4854
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"SHOTGUN_TOGGLE_TOXIC\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4926,6 +5273,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:4868
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"SHOTGUN_TOGGLE_CHAOS\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4941,6 +5289,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:4882
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"SHELL_LAUNCHER\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4956,6 +5305,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:4896
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"SHELL_LAUNCHER_CHAOS\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4971,6 +5321,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:4910
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"UNSPOOLER\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4986,6 +5337,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:4924
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"UNSPOOLER_CHAOS\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5001,6 +5353,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:4938
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"MINELAUNCHER_GIANT\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5016,6 +5369,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:4952
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"MINELAUNCHER_GIANT_CHAOS\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5031,6 +5385,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:4966
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"LASER_LIGHT_CHARGEGUN\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5046,6 +5401,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:4980
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"LASER_LIGHT_CHARGEGUN_CHAOS\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5061,6 +5417,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:4994
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"CRYSTAL_BURST_FIRE\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5076,6 +5433,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:5008
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"CRYSTAL_BURST_FIRE_CHAOS\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5091,6 +5449,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:5022
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"STRAWBERRY\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5106,6 +5465,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:5036
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"STRAWBERRY_CHAOS\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5121,6 +5481,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:5050
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"BOMB_ELITE\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5136,6 +5497,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:5064
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"BOMB_ELITE_CHAOS\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5151,6 +5513,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:5078
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"GASTER_BLASTER\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5166,6 +5529,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:5092
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"GASTER_BLASTER_CHAOS\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5181,6 +5545,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:5107
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"BEAM_MADNESS\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5196,6 +5561,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:5121
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"BEAM_MADNESS_ELITE\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5211,6 +5577,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:5135
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"ANCIENT_LASER\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5226,6 +5593,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:5149
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"ANCIENT_LASER_2\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5241,6 +5609,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:5163
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"ANCIENT_LASER_3\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5256,6 +5625,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:5177
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"ANCIENT_MISSILES\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5271,6 +5641,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:5191
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"ANCIENT_BOMB\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5286,6 +5657,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:5205
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"ANCIENT_MINELAUNCHER\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5301,6 +5673,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:5219
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"ANCIENT_BEAM\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5316,6 +5689,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:5233
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"ANCIENT_BEAM_2\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5331,6 +5705,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:5247
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"ANCIENT_BEAM_3\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5346,6 +5721,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:5261
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"ANCIENT_HAVOC\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5361,6 +5737,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:5275
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"ANCIENT_FOCUS\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5376,6 +5753,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:5289
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"ANCIENT_FOCUS_2\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5391,6 +5769,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:5303
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"ANCIENT_ION_1\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5406,6 +5785,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:5317
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"ANCIENT_ION_2\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5421,6 +5801,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:5331
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"ANCIENT_STUN\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5436,6 +5817,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:5346
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"ROYAL_LASER_3\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5451,6 +5833,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:5360
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"ROYAL_BEAM_3\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5466,6 +5849,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:5374
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"ROYAL_HAVOC\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5481,6 +5865,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:5388
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"ROYAL_FOCUS\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5496,6 +5881,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:5402
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"ROYAL_MISSILES\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5511,6 +5897,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:5416
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"ROYAL_BOMB\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5526,6 +5913,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:5430
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"ROYAL_ION_2\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5541,6 +5929,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:5445
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"PRIME_LASER\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5556,6 +5945,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:5459
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"BEAM_HARDSCIFI\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5571,6 +5961,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:5473
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"LASER_BURST_SYLVAN\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5586,6 +5977,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:5487
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"LASER_BURST_5_SYLVAN\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5601,6 +5993,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:5501
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"BEAM_4_SYLVAN\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5616,6 +6009,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:5515
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"SHOTGUN_GOLD_3\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5631,6 +6025,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:5530
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"GATLING_VERSION1\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5646,6 +6041,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:5544
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"GATLING_VERSION2\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5661,6 +6057,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:5558
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"GATLING_VERSION3\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5676,6 +6073,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:5572
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"GATLING_VERSION4\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5691,6 +6089,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:5586
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"GATLING_VERSION5\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5706,6 +6105,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:5600
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"GATLING_VERSION6\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5721,6 +6121,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:5614
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"GATLING_VERSION7\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5736,6 +6137,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:5628
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"GATLING_VERSION8\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5761,6 +6163,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:5651
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"HELLRAISER_FIRE_PLAYER\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5776,6 +6179,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:5665
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"HELLRAISER_HULL_PLAYER\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5791,6 +6195,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:5679
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"DRONE_SHIELD_POWERLESS\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5806,6 +6211,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:5693
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"DEFENSE_3_PLAYER_PLAYER\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5821,6 +6227,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:5708
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"BUTLER_DEFENSE\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5836,6 +6243,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:5722
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"BUTLER_BOARDER\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5851,6 +6259,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:5736
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"DIVREPAIR\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5866,6 +6275,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:5750
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"COMBAT_RANDOM_LASER\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5881,6 +6291,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:5764
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"COMBAT_RANDOM_MISSILE\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5896,6 +6307,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:5778
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"COMBAT_RANDOM_ION\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5911,6 +6323,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:5792
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"COMBAT_RANDOM_BEAM\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5926,6 +6339,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:5806
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"COMBAT_ENGINEER\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5941,6 +6355,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:5820
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"COMBAT_BIO_BEAM\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5956,6 +6371,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:5834
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"OMNI_DRONE\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5971,6 +6387,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:5849
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"LOOT_AUTO_1_LASER\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5986,6 +6403,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:5863
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"LOOT_AUTO_1_BEAM\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6001,6 +6419,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:5877
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"LOOT_AUG_1_AMP2\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6016,6 +6435,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:5891
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"LOOT_AUG_1_AMP3\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6031,6 +6451,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:5905
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"LOOT_AUG_1_AMP4\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6046,6 +6467,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:5919
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"LOOT_ENGI_1\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6061,6 +6483,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:5933
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"LOOT_ENGI_2\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6076,6 +6499,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:5947
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"LOOT_SEPARATIST_1_DEFEND\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6091,6 +6515,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:5961
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"LOOT_SEPARATIST_1_BOARDER\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6106,6 +6531,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:5975
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"LOOT_ESTATE_1_COMBAT\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6121,6 +6547,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:5989
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"LOOT_ESTATE_1_DEFENSE\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6136,6 +6563,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:6004
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"DEFENSE_TRINITY_MISSILE\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6151,6 +6579,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:6018
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"DEFENSE_TRINITY_DRONE\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6166,6 +6595,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:6032
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"DEFENSE_TRINITY_PROJECTILE\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6181,6 +6611,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:6046
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"DEFENSE_TRINITY_CHAOS\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6196,6 +6627,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:6060
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"YINYANG_BATTLE\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6211,6 +6643,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:6074
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"YINYANG_BOARDER\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6226,6 +6659,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:6088
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"YINYANG_BATTLE_CHAOS\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6241,6 +6675,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:6102
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"YINYANG_BOARDER_CHAOS\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6256,6 +6691,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:6116
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"SURGEON_BATTLE\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6271,6 +6707,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:6130
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"SURGEON_BOARDER\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6286,6 +6723,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:6144
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"SURGEON_BATTLE_CHAOS\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6301,6 +6739,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:6158
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"SURGEON_BOARDER_CHAOS\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6316,6 +6755,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:6172
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"SALT_MINER\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6331,6 +6771,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:6186
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"SALT_MINER_CHAOS\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6346,6 +6787,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:6200
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"HOLODRONE_BATTLE\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6361,6 +6803,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:6214
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"HOLODRONE_BOARDER\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6376,6 +6819,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:6228
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"HOLODRONE_BATTLE_CHAOS\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6391,6 +6835,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:6242
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"HOLODRONE_BOARDER_CHAOS\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6406,6 +6851,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:6257
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"ANCIENT_COMBAT_LASER\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6421,6 +6867,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:6271
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"ANCIENT_COMBAT_LASER_2\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6436,6 +6883,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:6285
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"ANCIENT_DEFENSE_1\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6451,6 +6899,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:6299
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"ANCIENT_COMBAT_ION\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6466,6 +6915,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:6313
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"ANCIENT_COMBAT_MISSILE\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6481,6 +6931,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:6327
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"MENDER\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6496,6 +6947,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:6341
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"DIRECTOR\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6511,6 +6963,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:6355
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"ATOM_BOARDER\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6526,6 +6979,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:6369
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"ATOM_DEFEND\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6541,6 +6995,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:6383
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"LIST_CREW_MORPH_ROOMBA\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6556,6 +7011,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:6397
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"ROYAL_COMBAT_LASER_2\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6571,6 +7027,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:6411
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"ROYAL_DEFENSE_1\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6586,6 +7043,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:6425
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"ROYAL_COMBAT_ION\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6601,6 +7059,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:6439
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"ROYAL_COMBAT_MISSILE\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6616,6 +7075,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:6453
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"MENDERR\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6631,6 +7091,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:6467
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"ATOMR_BOARDER\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6646,6 +7107,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:6481
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"ATOMR_DEFEND\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6661,6 +7123,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:6496
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"EX_CLOAK_FIRE\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6676,6 +7139,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:6510
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"EX_TELEPORT_HEAL\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6691,6 +7155,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:6525
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"FTL_JUMPER_SCANNER\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6706,6 +7171,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:6539
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"MULTIVERSE_DRIVE\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6721,6 +7187,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:6553
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"EX_PAYLOAD_CREATOR\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6736,6 +7203,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:6567
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"ATM_MACHINE\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6751,6 +7219,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:6581
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"INFINITE_BEANS\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6766,6 +7235,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:6595
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"MODULAR_STORE\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6781,6 +7251,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:6609
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"SUICIDE_BUTTON\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6796,6 +7267,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:6623
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"SUPER_ARMOR\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6811,6 +7283,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:6637
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"SOLAR_PANELS\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6826,6 +7299,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:6651
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"FLEET_LURE\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6841,6 +7315,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:6665
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"GHOST_SPAWNER\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6856,6 +7331,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:6679
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"ZOLTAN_SPAWNER\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6871,6 +7347,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:6693
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"SLUG_DUPLICATOR\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6886,6 +7363,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:6707
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"SLUG_DUPLICATOR_GHOST\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6901,6 +7379,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:6721
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"MEDBAY_DEFENSE\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6916,6 +7395,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:6735
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"CURA_SURGES_DRONES\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6931,6 +7411,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:6749
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"CURA_SURGES_FIRE\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6946,6 +7427,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:6763
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"CURA_SURGES_DAMAGE\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6961,6 +7443,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:6777
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"SYLVAN_SHIELD_REWARD\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6976,6 +7459,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:6794
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"ANCIENT_PREIGNITE\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6991,6 +7475,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:6808
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"ANCIENT_REPLICATOR\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -7006,6 +7491,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:6822
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"ANCIENT_PROTECTANT\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -7021,6 +7507,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:6836
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"ANCIENT_DNA\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -7038,6 +7525,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:6850
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"ITEM"
 " ANCIENT_SHIELD\"]/event/choice/text"
@@ -7054,6 +7542,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:6864
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"COMBAT_HAZARD\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -7069,6 +7558,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:6878
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"COMBAT_PILOT_JAMMER\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -7084,6 +7574,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:6892
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"ANCIENT_COMBAT_EQUALIZER\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -7099,6 +7590,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:6906
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[240]/event/choice/text"
 msgstr "Fortfahren..."
@@ -7114,6 +7606,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:6920
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"TULLY_PRESENT\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -7129,6 +7622,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:6934
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"QUARP_JUICE\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -7144,6 +7638,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:6948
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"NEBULA_GASSES\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -7159,6 +7654,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:6962
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"ORCHID_KIDS\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -7174,6 +7670,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:6976
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"SLUG_NARCOTICS\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -7189,6 +7686,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:6990
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"WEAPON_PREIGNITE\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -7204,6 +7702,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:7004
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"LOOT_COMPASS\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -7219,6 +7718,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:7018
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"GAMBLING_MACHINE\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -7234,6 +7734,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:7032
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"PROTON_PACK\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -7249,6 +7750,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:7046
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"MVBOSS_SPAWNER\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -7264,6 +7766,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:7060
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"SYSTEM_CASING_NEW\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -7279,6 +7782,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:7074
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[252]/event/choice/text"
 msgstr "Fortfahren..."
@@ -7294,6 +7798,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:7089
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"NO_GHOST_PLAYER\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -7309,6 +7814,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:7103
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"DEATH_VESTS\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -7324,6 +7830,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:7113
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"PIP_LIST_LOCKED_AUGS\"]/event/choice[1]/text"
 msgstr "Klar."
@@ -7334,6 +7841,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:7118
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_TECH_SELL\"]/choice[@req=\"PIP_LIST_LOCKED_AUGS\"]/event/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
@@ -7354,11 +7862,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:7143
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"SMUGGLER_SPECIAL_STORES_BASIC\"]/choice[1]/text"
 msgstr "Tue etwas an Bord des Schiffs."
 
 #: src-en/data/events_special_piracy.xml.append:7147
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"SMUGGLER_SPECIAL_STORES_BASIC\"]/choice[2]/text"
 msgstr "Nichts tun."
@@ -7388,6 +7898,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:7314
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//mod:findName[@name=\"SMUGGLER_CHOICE\"]/mod-"
 "append:choice/event/choice[1]/event/choice[1]/text"
@@ -7400,12 +7911,14 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:7322
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//mod:findName[@name=\"SMUGGLER_CHOICE\"]/mod-"
 "append:choice/event/choice[1]/event/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_piracy.xml.append:7328
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//mod:findName[@name=\"SMUGGLER_CHOICE\"]/mod-"
 "append:choice/event/choice[1]/event/choice[2]/text"
@@ -7418,12 +7931,14 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:7336
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//mod:findName[@name=\"SMUGGLER_CHOICE\"]/mod-"
 "append:choice/event/choice[1]/event/choice[2]/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_piracy.xml.append:7342
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//mod:findName[@name=\"SMUGGLER_CHOICE\"]/mod-"
 "append:choice/event/choice[1]/event/choice[3]/text"
@@ -7436,6 +7951,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:7350
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//mod:findName[@name=\"SMUGGLER_CHOICE\"]/mod-"
 "append:choice/event/choice[1]/event/choice[3]/event/choice/text"
@@ -7454,6 +7970,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:7364
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//mod:findName[@name=\"SMUGGLER_CHOICE\"]/mod-"
 "append:choice/event/choice[1]/event/choice[4]/event/choice/text"
@@ -7472,12 +7989,14 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:7374
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//mod:findName[@name=\"SMUGGLER_CHOICE\"]/mod-"
 "append:choice/event/choice[1]/event/choice[5]/event/choice[1]/text"
 msgstr "Tue etwas an Bord des Schiffs."
 
 #: src-en/data/events_special_piracy.xml.append:7378
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//mod:findName[@name=\"SMUGGLER_CHOICE\"]/mod-"
 "append:choice/event/choice[1]/event/choice[5]/event/choice[2]/text"
@@ -7496,6 +8015,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:7390
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//mod:findName[@name=\"SMUGGLER_CHOICE\"]/mod-"
 "append:choice/event/choice[2]/event/choice[1]/text"
@@ -7508,12 +8028,14 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:7398
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//mod:findName[@name=\"SMUGGLER_CHOICE\"]/mod-"
 "append:choice/event/choice[2]/event/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_piracy.xml.append:7404
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//mod:findName[@name=\"SMUGGLER_CHOICE\"]/mod-"
 "append:choice/event/choice[2]/event/choice[2]/text"
@@ -7526,12 +8048,14 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:7412
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//mod:findName[@name=\"SMUGGLER_CHOICE\"]/mod-"
 "append:choice/event/choice[2]/event/choice[2]/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_piracy.xml.append:7418
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//mod:findName[@name=\"SMUGGLER_CHOICE\"]/mod-"
 "append:choice/event/choice[2]/event/choice[3]/text"
@@ -7544,6 +8068,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:7426
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//mod:findName[@name=\"SMUGGLER_CHOICE\"]/mod-"
 "append:choice/event/choice[2]/event/choice[3]/event/choice/text"
@@ -7562,6 +8087,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:7440
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//mod:findName[@name=\"SMUGGLER_CHOICE\"]/mod-"
 "append:choice/event/choice[2]/event/choice[4]/event/choice/text"
@@ -7580,12 +8106,14 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:7450
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//mod:findName[@name=\"SMUGGLER_CHOICE\"]/mod-"
 "append:choice/event/choice[2]/event/choice[5]/event/choice[1]/text"
 msgstr "Tue etwas an Bord des Schiffs."
 
 #: src-en/data/events_special_piracy.xml.append:7454
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//mod:findName[@name=\"SMUGGLER_CHOICE\"]/mod-"
 "append:choice/event/choice[2]/event/choice[5]/event/choice[2]/text"
@@ -7604,12 +8132,14 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:7466
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//mod:findName[@name=\"SMUGGLER_CHOICE\"]/mod-"
 "append:choice/event/choice[3]/event/choice[1]/text"
 msgstr "Tue etwas an Bord des Schiffs."
 
 #: src-en/data/events_special_piracy.xml.append:7470
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//mod:findName[@name=\"SMUGGLER_CHOICE\"]/mod-"
 "append:choice/event/choice[3]/event/choice[2]/text"
@@ -7656,11 +8186,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:7511
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"SMUGGLER_SPECIAL_STORE_THICKWEAPONS\"]/choice[1]/text"
 msgstr "Tue etwas an Bord des Schiffs."
 
 #: src-en/data/events_special_piracy.xml.append:7515
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"SMUGGLER_SPECIAL_STORE_THICKWEAPONS\"]/choice[2]/text"
 msgstr "Nichts tun."
@@ -7671,11 +8203,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:7524
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"SMUGGLER_SPECIAL_STORE_PLAYERWEAPONS\"]/choice[1]/text"
 msgstr "Tue etwas an Bord des Schiffs."
 
 #: src-en/data/events_special_piracy.xml.append:7528
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"SMUGGLER_SPECIAL_STORE_PLAYERWEAPONS\"]/choice[2]/text"
 msgstr "Nichts tun."
@@ -7686,11 +8220,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:7537
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"SMUGGLER_SPECIAL_STORE_OFFENSEDRONES\"]/choice[1]/text"
 msgstr "Tue etwas an Bord des Schiffs."
 
 #: src-en/data/events_special_piracy.xml.append:7541
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"SMUGGLER_SPECIAL_STORE_OFFENSEDRONES\"]/choice[2]/text"
 msgstr "Nichts tun."
@@ -7701,11 +8237,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:7550
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"SMUGGLER_SPECIAL_STORE_DEFENSEDRONES\"]/choice[1]/text"
 msgstr "Tue etwas an Bord des Schiffs."
 
 #: src-en/data/events_special_piracy.xml.append:7554
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"SMUGGLER_SPECIAL_STORE_DEFENSEDRONES\"]/choice[2]/text"
 msgstr "Nichts tun."
@@ -7716,11 +8254,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:7563
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"SMUGGLER_SPECIAL_STORE_MOREAUGMENTS\"]/choice[1]/text"
 msgstr "Tue etwas an Bord des Schiffs."
 
 #: src-en/data/events_special_piracy.xml.append:7567
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"SMUGGLER_SPECIAL_STORE_MOREAUGMENTS\"]/choice[2]/text"
 msgstr "Nichts tun."
@@ -7731,11 +8271,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:7576
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"SMUGGLER_SPECIAL_STORE_TRANSPORT\"]/choice[1]/text"
 msgstr "Tue etwas an Bord des Schiffs."
 
 #: src-en/data/events_special_piracy.xml.append:7580
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"SMUGGLER_SPECIAL_STORE_TRANSPORT\"]/choice[2]/text"
 msgstr "Nichts tun."
@@ -7758,6 +8300,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:7596
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_WORKSHOP\"]/choice[@req=\"rep_comb_smuggler\""
 " and @lvl=\"3\"]/event/choice/text"
@@ -7788,12 +8331,14 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:7613
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_WORKSHOP\"]/choice[@req=\"rep_comb_smuggler\""
 " and @lvl=\"1\"]/event/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_piracy.xml.append:7619
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_WORKSHOP\"]/choice[@req=\"rep_comb_smuggler\""
 " and @lvl=\"1\"]/event/choice[2]/text"
@@ -7806,12 +8351,14 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:7624
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_WORKSHOP\"]/choice[@req=\"rep_comb_smuggler\""
 " and @lvl=\"1\"]/event/choice[2]/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_piracy.xml.append:7630
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_WORKSHOP\"]/choice[@req=\"rep_comb_smuggler\""
 " and @lvl=\"1\"]/event/choice[3]/text"
@@ -7824,12 +8371,14 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:7634
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_WORKSHOP\"]/choice[@req=\"rep_comb_smuggler\""
 " and @lvl=\"1\"]/event/choice[3]/event/choice[1]/text"
 msgstr "Tue etwas an Bord des Schiffs."
 
 #: src-en/data/events_special_piracy.xml.append:7638
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_WORKSHOP\"]/choice[@req=\"rep_comb_smuggler\""
 " and @lvl=\"1\"]/event/choice[3]/event/choice[2]/text"
@@ -7842,6 +8391,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:7650
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_WORKSHOP\"]/choice[4]/text"
 msgstr "Greife sie an!"
@@ -7852,11 +8402,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:7655
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_WORKSHOP\"]/choice[4]/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_piracy.xml.append:7661
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_WORKSHOP\"]/choice[5]/text"
 msgstr "Ignoriere sie."
@@ -7867,11 +8419,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:7665
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_WORKSHOP\"]/choice[5]/event/choice[1]/text"
 msgstr "Tue etwas an Bord des Schiffs."
 
 #: src-en/data/events_special_piracy.xml.append:7669
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_WORKSHOP\"]/choice[5]/event/choice[2]/text"
 msgstr "Nichts tun."
@@ -7902,6 +8456,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:7690
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_WORKSHOP_DOCK\"]/choice[@req=\"OBSIDIAN_ARMOR_1\"]/event/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
@@ -7932,6 +8487,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:7714
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_WORKSHOP_DOCK\"]/choice[@req=\"OBSIDIAN_ARMOR_2\"]/event/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
@@ -7962,6 +8518,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:7738
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_WORKSHOP_DOCK\"]/choice[@req=\"OBSIDIAN_ARMOR_3\"]/event/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
@@ -7992,6 +8549,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:7762
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_WORKSHOP_DOCK\"]/choice[@req=\"OBSIDIAN_ARMOR_4\"]/event/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
@@ -8022,6 +8580,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:7788
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_WORKSHOP_DOCK\"]/choice[@req=\"OBSIDIAN_ARMOR_5\"]/event/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
@@ -8052,6 +8611,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:7813
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_WORKSHOP_DOCK\"]/choice[@req=\"OBSIDIAN_ARMOR_6\"]/event/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
@@ -8082,6 +8642,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:7838
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_WORKSHOP_DOCK\"]/choice[@req=\"OBSIDIAN_ARMOR_7\"]/event/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
@@ -8112,6 +8673,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:7863
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_WORKSHOP_DOCK\"]/choice[@req=\"OBSIDIAN_ARMOR_8\"]/event/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
@@ -8142,6 +8704,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:7888
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_WORKSHOP_DOCK\"]/choice[@req=\"OBSIDIAN_ARMOR_9\"]/event/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
@@ -8172,6 +8735,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:7916
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_WORKSHOP_DOCK\"]/choice[@req=\"OBSIDIAN_ARMOR_10\"]/event/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
@@ -8202,6 +8766,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:7943
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_WORKSHOP_DOCK\"]/choice[@req=\"OBSIDIAN_ARMOR_11\"]/event/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
@@ -8232,6 +8797,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:7970
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_WORKSHOP_DOCK\"]/choice[@req=\"OBSIDIAN_ARMOR_12\"]/event/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
@@ -8262,6 +8828,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:7997
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_WORKSHOP_DOCK\"]/choice[@req=\"OBSIDIAN_ARMOR_13\"]/event/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
@@ -8292,6 +8859,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:8026
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_WORKSHOP_DOCK\"]/choice[@req=\"OBSIDIAN_ARMOR_ION\"]/event/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
@@ -8322,6 +8890,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:8054
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_WORKSHOP_DOCK\"]/choice[@req=\"OBSIDIAN_ARMOR_SYSTEM\"]/event/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
@@ -8352,6 +8921,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:8082
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_WORKSHOP_DOCK\"]/choice[@req=\"OBSIDIAN_ARMOR_SHARD\"]/event/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
@@ -8382,6 +8952,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:8109
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_WORKSHOP_DOCK\"]/choice[@req=\"MULTIVERSE_DRIVE_GOOD\"]/event/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
@@ -8412,6 +8983,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:8140
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_WORKSHOP_DOCK\"]/choice[@req=\"EXTRA_LIFE\"]/event/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
@@ -8442,6 +9014,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:8166
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_WORKSHOP_DOCK\"]/choice[@req=\"EMERGENCY_DRIVE\"]/event/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
@@ -8472,6 +9045,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:8191
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_WORKSHOP_DOCK\"]/choice[@req=\"EQUINOID_DUPLICATOR\"]/event/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
@@ -8502,6 +9076,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:8217
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_WORKSHOP_DOCK\"]/choice[@req=\"GOLD_ARMOR\"]/event/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
@@ -8532,6 +9107,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:8241
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_WORKSHOP_DOCK\"]/choice[@req=\"LOCKED_GLOBAL_TELEPORT\"]/event/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
@@ -8562,6 +9138,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:8271
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_WORKSHOP_DOCK\"]/choice[@req=\"LOCKED_SHIP_TELEPORT\"]/event/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
@@ -8592,6 +9169,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:8298
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_WORKSHOP_DOCK\"]/choice[@req=\"CRYSTAL_ARMOR_100\"]/event/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
@@ -8622,6 +9200,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:8324
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_WORKSHOP_DOCK\"]/choice[@req=\"SYLVAN_SHIELD\"]/event/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
@@ -8652,6 +9231,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:8356
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_WORKSHOP_DOCK\"]/choice[@req=\"SYLVAN_SHIELD_CONTINUITY\"]/event/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
@@ -8692,6 +9272,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:8388
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_WORKSHOP_DOCK\"]/choice[@req=\"NO_GHOST\"]/event/choice[1]/event/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
@@ -8707,6 +9288,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:8403
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_WORKSHOP_DOCK\"]/choice[@req=\"NO_GHOST\"]/event/choice[1]/event/choice[2]/event/choice/text"
 msgstr "Fortfahren..."
@@ -8737,6 +9319,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:8431
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_WORKSHOP_DOCK\"]/choice[@req=\"LOCKED_ROCK_ARMOR\"]/event/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
@@ -8767,6 +9350,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:8458
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_WORKSHOP_DOCK\"]/choice[@req=\"PALADIN_ARMOR\"]/event/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
@@ -8797,6 +9381,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:8490
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_WORKSHOP_DOCK\"]/choice[@req=\"PALADIN_ARMOR_PLAYER\"]/event/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
@@ -8827,6 +9412,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:8516
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_WORKSHOP_DOCK\"]/choice[@req=\"SALT_ARMOR\"]/event/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
@@ -8857,6 +9443,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:8541
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_WORKSHOP_DOCK\"]/choice[@req=\"LOCKED_REGEN_ARMOR\"]/event/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
@@ -8887,6 +9474,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:8566
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_WORKSHOP_DOCK\"]/choice[@req=\"LOCKED_CRYSTAL_ARMOR\"]/event/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
@@ -8917,6 +9505,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:8591
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_WORKSHOP_DOCK\"]/choice[@req=\"LOCKED_ENERGY_SHIELD\"]/event/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
@@ -8947,6 +9536,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:8616
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_WORKSHOP_DOCK\"]/choice[@req=\"OSMIAN_BATTERIES\"]/event/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
@@ -8977,6 +9567,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:8641
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_WORKSHOP_DOCK\"]/choice[@req=\"LOCKED_SLUG_GEL\"]/event/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
@@ -9007,6 +9598,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:8666
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_WORKSHOP_DOCK\"]/choice[@req=\"HEKTAR_GEL\"]/event/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
@@ -9037,6 +9629,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:8691
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_WORKSHOP_DOCK\"]/choice[@req=\"PLEASURE_GEL\"]/event/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
@@ -9067,6 +9660,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:8716
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_WORKSHOP_DOCK\"]/choice[@req=\"LOCKED_CREW_STIMS\"]/event/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
@@ -9097,6 +9691,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:8741
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_WORKSHOP_DOCK\"]/choice[@req=\"LOCKED_SUPER_CREW_STIMS\"]/event/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
@@ -9127,6 +9722,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:8766
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_WORKSHOP_DOCK\"]/choice[@req=\"LOCKED_ELITE_STIMS\"]/event/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
@@ -9157,6 +9753,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:8791
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_WORKSHOP_DOCK\"]/choice[@req=\"LOCKED_SUZERAIN_CREW_STIMS\"]/event/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
@@ -9187,6 +9784,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:8816
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_WORKSHOP_DOCK\"]/choice[@req=\"LOCKED_KERNAL_REPLICATOR\"]/event/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
@@ -9217,6 +9815,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:8841
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_WORKSHOP_DOCK\"]/choice[@req=\"SPORE_AIR_TOXIC\"]/event/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
@@ -9247,6 +9846,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:8866
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_WORKSHOP_DOCK\"]/choice[@req=\"SPORE_AIR_BUFF\"]/event/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
@@ -9277,6 +9877,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:8892
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_WORKSHOP_DOCK\"]/choice[@req=\"SPORE_SHIPMENT\"]/event/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
@@ -9307,6 +9908,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:8918
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_WORKSHOP_DOCK\"]/choice[@req=\"SPORE_AIR_ELITE\"]/event/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
@@ -9337,6 +9939,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:8943
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_WORKSHOP_DOCK\"]/choice[@req=\"PECULIAR_GAS\"]/event/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
@@ -9367,6 +9970,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:8968
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_WORKSHOP_DOCK\"]/choice[@req=\"LOCKED_TOXIC_GAS\"]/event/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
@@ -9397,6 +10001,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:8993
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_WORKSHOP_DOCK\"]/choice[@req=\"LOCKED_NANITE_GAS\"]/event/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
@@ -9427,6 +10032,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:9018
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_WORKSHOP_DOCK\"]/choice[@req=\"LOCKED_REGEN_GAS\"]/event/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
@@ -9457,6 +10063,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:9050
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_WORKSHOP_DOCK\"]/choice[@req=\"RADIANT_GAS\"]/event/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
@@ -9487,6 +10094,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:9075
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_WORKSHOP_DOCK\"]/choice[@req=\"REPAIR_HULL\"]/event/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
@@ -9517,6 +10125,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:9104
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_WORKSHOP_DOCK\"]/choice[@req=\"LOCKED_COAL_AUG\"]/event/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
@@ -9527,6 +10136,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:9109
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_WORKSHOP_DOCK\"]/choice[@req=\"LOCKED_COAL_AUG\"]/event/choice[1]/event/choice/event/choice/text"
 msgstr "Fortfahren..."
@@ -9537,6 +10147,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:9114
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_WORKSHOP_DOCK\"]/choice[@req=\"LOCKED_COAL_AUG\"]/event/choice[1]/event/choice/event/choice/event/choice/text"
 msgstr "Fortfahren..."
@@ -9567,6 +10178,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:9143
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_WORKSHOP_DOCK\"]/choice[@req=\"LOCKED_ANCIENT_SHIELD\"]/event/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
@@ -9597,6 +10209,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:9169
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_WORKSHOP_DOCK\"]/choice[@req=\"LOCKED_ROYAL_SHIELD\"]/event/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
@@ -9627,6 +10240,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:9195
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_WORKSHOP_DOCK\"]/choice[@req=\"RHYME_SHIELDS\"]/event/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
@@ -9657,6 +10271,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:9220
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_WORKSHOP_DOCK\"]/choice[@req=\"RHYME_SHIELDS_B\"]/event/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
@@ -9687,6 +10302,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:9245
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_WORKSHOP_DOCK\"]/choice[@req=\"RHYME_SHIELDS_C\"]/event/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
@@ -9717,11 +10333,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:9269
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_WORKSHOP_DOCK\"]/choice[@req=\"LOCKED_PROTON_PACK\"]/event/choice[1]/event/choice[1]/text"
 msgstr "Tue etwas an Bord des Schiffs."
 
 #: src-en/data/events_special_piracy.xml.append:9273
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_WORKSHOP_DOCK\"]/choice[@req=\"LOCKED_PROTON_PACK\"]/event/choice[1]/event/choice[2]/text"
 msgstr "Nichts tun."
@@ -9752,6 +10370,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:9298
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_WORKSHOP_DOCK\"]/choice[@req=\"LOCKED_NANOBOT_DEFENSE_SYSTEM\"]/event/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
@@ -9782,6 +10401,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:9322
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_WORKSHOP_DOCK\"]/choice[@req=\"LOCKED_SYSTEM_CASING\"]/event/choice[1]/event/choice[@req=\"sensors\""
 " and @lvl=\"1\"]/text"
@@ -9794,6 +10414,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:9327
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_WORKSHOP_DOCK\"]/choice[@req=\"LOCKED_SYSTEM_CASING\"]/event/choice[1]/event/choice[@req=\"sensors\""
 " and @lvl=\"1\"]/event/choice[@req=\"doors\" and @lvl=\"1\"]/text"
@@ -9806,6 +10427,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:9332
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_WORKSHOP_DOCK\"]/choice[@req=\"LOCKED_SYSTEM_CASING\"]/event/choice[1]/event/choice[@req=\"sensors\""
 " and @lvl=\"1\"]/event/choice[@req=\"doors\" and "
@@ -9820,6 +10442,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:9337
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_WORKSHOP_DOCK\"]/choice[@req=\"LOCKED_SYSTEM_CASING\"]/event/choice[1]/event/choice[@req=\"sensors\""
 " and @lvl=\"1\"]/event/choice[@req=\"doors\" and "
@@ -9827,6 +10450,7 @@ msgid ""
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_piracy.xml.append:9343
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_WORKSHOP_DOCK\"]/choice[@req=\"LOCKED_SYSTEM_CASING\"]/event/choice[1]/event/choice[@req=\"sensors\""
 " and @lvl=\"1\"]/event/choice[@req=\"doors\" and "
@@ -9841,6 +10465,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:9348
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_WORKSHOP_DOCK\"]/choice[@req=\"LOCKED_SYSTEM_CASING\"]/event/choice[1]/event/choice[@req=\"sensors\""
 " and @lvl=\"1\"]/event/choice[@req=\"doors\" and "
@@ -9848,6 +10473,7 @@ msgid ""
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_piracy.xml.append:9356
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_WORKSHOP_DOCK\"]/choice[@req=\"LOCKED_SYSTEM_CASING\"]/event/choice[1]/event/choice[@req=\"sensors\""
 " and @lvl=\"1\"]/event/choice[@req=\"doors\" and @lvl=\"0\"]/text"
@@ -9860,6 +10486,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:9361
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_WORKSHOP_DOCK\"]/choice[@req=\"LOCKED_SYSTEM_CASING\"]/event/choice[1]/event/choice[@req=\"sensors\""
 " and @lvl=\"1\"]/event/choice[@req=\"doors\" and "
@@ -9874,6 +10501,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:9366
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_WORKSHOP_DOCK\"]/choice[@req=\"LOCKED_SYSTEM_CASING\"]/event/choice[1]/event/choice[@req=\"sensors\""
 " and @lvl=\"1\"]/event/choice[@req=\"doors\" and "
@@ -9881,6 +10509,7 @@ msgid ""
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_piracy.xml.append:9372
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_WORKSHOP_DOCK\"]/choice[@req=\"LOCKED_SYSTEM_CASING\"]/event/choice[1]/event/choice[@req=\"sensors\""
 " and @lvl=\"1\"]/event/choice[@req=\"doors\" and "
@@ -9895,6 +10524,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:9377
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_WORKSHOP_DOCK\"]/choice[@req=\"LOCKED_SYSTEM_CASING\"]/event/choice[1]/event/choice[@req=\"sensors\""
 " and @lvl=\"1\"]/event/choice[@req=\"doors\" and "
@@ -9902,6 +10532,7 @@ msgid ""
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_piracy.xml.append:9387
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_WORKSHOP_DOCK\"]/choice[@req=\"LOCKED_SYSTEM_CASING\"]/event/choice[1]/event/choice[@req=\"sensors\""
 " and @lvl=\"0\"]/text"
@@ -9914,6 +10545,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:9392
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_WORKSHOP_DOCK\"]/choice[@req=\"LOCKED_SYSTEM_CASING\"]/event/choice[1]/event/choice[@req=\"sensors\""
 " and @lvl=\"0\"]/event/choice[@req=\"doors\" and @lvl=\"1\"]/text"
@@ -9926,6 +10558,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:9397
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_WORKSHOP_DOCK\"]/choice[@req=\"LOCKED_SYSTEM_CASING\"]/event/choice[1]/event/choice[@req=\"sensors\""
 " and @lvl=\"0\"]/event/choice[@req=\"doors\" and "
@@ -9940,6 +10573,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:9402
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_WORKSHOP_DOCK\"]/choice[@req=\"LOCKED_SYSTEM_CASING\"]/event/choice[1]/event/choice[@req=\"sensors\""
 " and @lvl=\"0\"]/event/choice[@req=\"doors\" and "
@@ -9947,6 +10581,7 @@ msgid ""
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_piracy.xml.append:9408
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_WORKSHOP_DOCK\"]/choice[@req=\"LOCKED_SYSTEM_CASING\"]/event/choice[1]/event/choice[@req=\"sensors\""
 " and @lvl=\"0\"]/event/choice[@req=\"doors\" and "
@@ -9961,6 +10596,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:9413
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_WORKSHOP_DOCK\"]/choice[@req=\"LOCKED_SYSTEM_CASING\"]/event/choice[1]/event/choice[@req=\"sensors\""
 " and @lvl=\"0\"]/event/choice[@req=\"doors\" and "
@@ -9968,6 +10604,7 @@ msgid ""
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_piracy.xml.append:9421
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_WORKSHOP_DOCK\"]/choice[@req=\"LOCKED_SYSTEM_CASING\"]/event/choice[1]/event/choice[@req=\"sensors\""
 " and @lvl=\"0\"]/event/choice[@req=\"doors\" and @lvl=\"0\"]/text"
@@ -9980,6 +10617,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:9426
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_WORKSHOP_DOCK\"]/choice[@req=\"LOCKED_SYSTEM_CASING\"]/event/choice[1]/event/choice[@req=\"sensors\""
 " and @lvl=\"0\"]/event/choice[@req=\"doors\" and "
@@ -9994,6 +10632,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:9431
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_WORKSHOP_DOCK\"]/choice[@req=\"LOCKED_SYSTEM_CASING\"]/event/choice[1]/event/choice[@req=\"sensors\""
 " and @lvl=\"0\"]/event/choice[@req=\"doors\" and "
@@ -10001,6 +10640,7 @@ msgid ""
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_piracy.xml.append:9437
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_WORKSHOP_DOCK\"]/choice[@req=\"LOCKED_SYSTEM_CASING\"]/event/choice[1]/event/choice[@req=\"sensors\""
 " and @lvl=\"0\"]/event/choice[@req=\"doors\" and "
@@ -10015,6 +10655,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:9442
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_WORKSHOP_DOCK\"]/choice[@req=\"LOCKED_SYSTEM_CASING\"]/event/choice[1]/event/choice[@req=\"sensors\""
 " and @lvl=\"0\"]/event/choice[@req=\"doors\" and "
@@ -10052,11 +10693,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:9486
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_WORKSHOP_DOCK\"]/choice[66]/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_piracy.xml.append:9494
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_WORKSHOP_DOCK\"]/choice[67]/text"
 msgstr "Lehne sein Angebot ab."
@@ -10067,11 +10710,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:9498
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_WORKSHOP_DOCK\"]/choice[67]/event/choice[1]/text"
 msgstr "Tue etwas an Bord des Schiffs."
 
 #: src-en/data/events_special_piracy.xml.append:9502
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"PIP_SMUGGLER_WORKSHOP_DOCK\"]/choice[67]/event/choice[2]/text"
 msgstr "Nichts tun."
@@ -10330,6 +10975,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:9722
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"MERCENARY_TARGETS_1\"]/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
@@ -10355,6 +11001,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:9760
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"MERCENARY_TARGETS_2\"]/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
@@ -10380,6 +11027,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:9798
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"MERCENARY_TARGETS_3\"]/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
@@ -10405,6 +11053,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:9836
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"MERCENARY_TARGETS_4\"]/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
@@ -10430,6 +11079,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:9874
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"MERCENARY_TARGETS_5\"]/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
@@ -10455,6 +11105,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:9914
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"MERCENARY_TARGETS_6\"]/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
@@ -10480,6 +11131,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:9952
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"MERCENARY_TARGETS_7\"]/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
@@ -10505,6 +11157,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:9990
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"MERCENARY_TARGETS_8\"]/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
@@ -10530,6 +11183,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:10028
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"MERCENARY_TARGETS_9\"]/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
@@ -10555,6 +11209,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:10072
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"MERCENARY_TARGETS_UNIQUE_1\"]/choice[1]/event/choice[1]/text"
 msgstr "Jap."
@@ -10565,11 +11220,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:10082
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"MERCENARY_TARGETS_UNIQUE_1\"]/choice[1]/event/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_piracy.xml.append:10088
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"MERCENARY_TARGETS_UNIQUE_1\"]/choice[1]/event/choice[2]/text"
 msgstr "Doch nicht."
@@ -10595,6 +11252,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:10134
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"MERCENARY_TARGETS_UNIQUE_2\"]/choice[1]/event/choice[1]/text"
 msgstr "Jap."
@@ -10605,11 +11263,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:10144
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"MERCENARY_TARGETS_UNIQUE_2\"]/choice[1]/event/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_piracy.xml.append:10150
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"MERCENARY_TARGETS_UNIQUE_2\"]/choice[1]/event/choice[2]/text"
 msgstr "Doch nicht."
@@ -10635,11 +11295,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:10190
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$/dummyroot/FTL/event[@name=\"MERCENARY_TARGETS_QUEST_LATE_UNIQUE_1\"]/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_piracy.xml.append:10198
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$/dummyroot/FTL/event[@name=\"MERCENARY_TARGETS_QUEST_LATE_UNIQUE_1\"]/choice[2]/text"
 msgstr "Gehe wieder."
@@ -10650,11 +11312,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:10202
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$/dummyroot/FTL/event[@name=\"MERCENARY_TARGETS_QUEST_LATE_UNIQUE_1\"]/choice[2]/event/choice[1]/text"
 msgstr "Tue etwas an Bord des Schiffs."
 
 #: src-en/data/events_special_piracy.xml.append:10206
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$/dummyroot/FTL/event[@name=\"MERCENARY_TARGETS_QUEST_LATE_UNIQUE_1\"]/choice[2]/event/choice[2]/text"
 msgstr "Nichts tun."
@@ -10675,11 +11339,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:10223
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$/dummyroot/FTL/event[@name=\"MERCENARY_TARGETS_QUEST_DAMAGED_UNIQUE_1\"]/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_piracy.xml.append:10231
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$/dummyroot/FTL/event[@name=\"MERCENARY_TARGETS_QUEST_DAMAGED_UNIQUE_1\"]/choice[2]/text"
 msgstr "Nö."
@@ -10690,6 +11356,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:10235
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$/dummyroot/FTL/event[@name=\"MERCENARY_TARGETS_QUEST_DAMAGED_UNIQUE_1\"]/choice[2]/event/choice/text"
 msgstr "Fortfahren..."
@@ -10700,6 +11367,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:10247
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$/dummyroot/FTL/event[@name=\"MERCENARY_TARGETS_QUEST_PERFECT_UNIQUE_1\"]/choice/text"
 msgstr "Fortfahren..."
@@ -10720,11 +11388,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:10262
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$/dummyroot/FTL/event[@name=\"MERCENARY_TARGETS_QUEST_LATE_UNIQUE_2\"]/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_piracy.xml.append:10270
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$/dummyroot/FTL/event[@name=\"MERCENARY_TARGETS_QUEST_LATE_UNIQUE_2\"]/choice[2]/text"
 msgstr "Gehe wieder."
@@ -10735,11 +11405,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:10274
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$/dummyroot/FTL/event[@name=\"MERCENARY_TARGETS_QUEST_LATE_UNIQUE_2\"]/choice[2]/event/choice[1]/text"
 msgstr "Tue etwas an Bord des Schiffs."
 
 #: src-en/data/events_special_piracy.xml.append:10278
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$/dummyroot/FTL/event[@name=\"MERCENARY_TARGETS_QUEST_LATE_UNIQUE_2\"]/choice[2]/event/choice[2]/text"
 msgstr "Nichts tun."
@@ -10760,11 +11432,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:10295
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$/dummyroot/FTL/event[@name=\"MERCENARY_TARGETS_QUEST_DAMAGED_UNIQUE_2\"]/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_piracy.xml.append:10303
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$/dummyroot/FTL/event[@name=\"MERCENARY_TARGETS_QUEST_DAMAGED_UNIQUE_2\"]/choice[2]/text"
 msgstr "Nö."
@@ -10775,6 +11449,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:10307
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$/dummyroot/FTL/event[@name=\"MERCENARY_TARGETS_QUEST_DAMAGED_UNIQUE_2\"]/choice[2]/event/choice/text"
 msgstr "Fortfahren..."
@@ -10785,6 +11460,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:10319
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$/dummyroot/FTL/event[@name=\"MERCENARY_TARGETS_QUEST_PERFECT_UNIQUE_2\"]/choice/text"
 msgstr "Fortfahren..."
@@ -10795,6 +11471,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:10426
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"MERCENARY_TARGETS_QUEST_LOW\"]/choice/text"
 msgstr "Fortfahren..."
@@ -10805,6 +11482,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:10436
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"MERCENARY_TARGETS_QUEST_MEDIUM\"]/choice/text"
 msgstr "Fortfahren..."
@@ -10815,6 +11493,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:10446
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"MERCENARY_TARGETS_QUEST_HIGH\"]/choice/text"
 msgstr "Fortfahren..."
@@ -10825,6 +11504,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:10456
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"MERCENARY_TARGETS_QUEST_VERYHIGH\"]/choice/text"
 msgstr "Fortfahren..."
@@ -10835,11 +11515,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:10469
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$/dummyroot/FTL/event[@name=\"MERCENARY_TARGETS_REWARD_LOWSTANDARD\"]/choice[1]/text"
 msgstr "Tue etwas an Bord des Schiffs."
 
 #: src-en/data/events_special_piracy.xml.append:10473
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$/dummyroot/FTL/event[@name=\"MERCENARY_TARGETS_REWARD_LOWSTANDARD\"]/choice[2]/text"
 msgstr "Nichts tun."
@@ -10850,11 +11532,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:10482
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$/dummyroot/FTL/event[@name=\"MERCENARY_TARGETS_REWARD_MEDSTANDARD\"]/choice[1]/text"
 msgstr "Tue etwas an Bord des Schiffs."
 
 #: src-en/data/events_special_piracy.xml.append:10486
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$/dummyroot/FTL/event[@name=\"MERCENARY_TARGETS_REWARD_MEDSTANDARD\"]/choice[2]/text"
 msgstr "Nichts tun."
@@ -10865,11 +11549,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:10495
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$/dummyroot/FTL/event[@name=\"MERCENARY_TARGETS_REWARD_HIGHSTANDARD\"]/choice[1]/text"
 msgstr "Tue etwas an Bord des Schiffs."
 
 #: src-en/data/events_special_piracy.xml.append:10499
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$/dummyroot/FTL/event[@name=\"MERCENARY_TARGETS_REWARD_HIGHSTANDARD\"]/choice[2]/text"
 msgstr "Nichts tun."
@@ -10880,11 +11566,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:10508
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$/dummyroot/FTL/event[@name=\"MERCENARY_TARGETS_REWARD_HIGHSTUFF\"]/choice[1]/text"
 msgstr "Tue etwas an Bord des Schiffs."
 
 #: src-en/data/events_special_piracy.xml.append:10512
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$/dummyroot/FTL/event[@name=\"MERCENARY_TARGETS_REWARD_HIGHSTUFF\"]/choice[2]/text"
 msgstr "Nichts tun."
@@ -10915,11 +11603,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:10531
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$/dummyroot/FTL/event[@name=\"MERCENARY_TARGETS_REWARD_THREESCRAP\"]/choice/event/choice/event/choice[1]/text"
 msgstr "Tue etwas an Bord des Schiffs."
 
 #: src-en/data/events_special_piracy.xml.append:10535
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$/dummyroot/FTL/event[@name=\"MERCENARY_TARGETS_REWARD_THREESCRAP\"]/choice/event/choice/event/choice[2]/text"
 msgstr "Nichts tun."
@@ -10930,11 +11620,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:10548
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$/dummyroot/FTL/event[@name=\"MERCENARY_TARGETS_REWARD_WEAPON\"]/choice[1]/text"
 msgstr "Tue etwas an Bord des Schiffs."
 
 #: src-en/data/events_special_piracy.xml.append:10552
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$/dummyroot/FTL/event[@name=\"MERCENARY_TARGETS_REWARD_WEAPON\"]/choice[2]/text"
 msgstr "Nichts tun."
@@ -10945,11 +11637,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:10561
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$/dummyroot/FTL/event[@name=\"MERCENARY_TARGETS_REWARD_ITEM\"]/choice[1]/text"
 msgstr "Tue etwas an Bord des Schiffs."
 
 #: src-en/data/events_special_piracy.xml.append:10565
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$/dummyroot/FTL/event[@name=\"MERCENARY_TARGETS_REWARD_ITEM\"]/choice[2]/text"
 msgstr "Nichts tun."
@@ -10990,11 +11684,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:10589
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$/dummyroot/FTL/event[@name=\"MERCENARY_TARGETS_REWARD_FOURSCRAP\"]/choice/event/choice/event/choice/event/choice[1]/text"
 msgstr "Tue etwas an Bord des Schiffs."
 
 #: src-en/data/events_special_piracy.xml.append:10593
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$/dummyroot/FTL/event[@name=\"MERCENARY_TARGETS_REWARD_FOURSCRAP\"]/choice/event/choice/event/choice/event/choice[2]/text"
 msgstr "Nichts tun."
@@ -11045,11 +11741,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:10628
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$/dummyroot/FTL/event[@name=\"MERCENARY_TARGETS_REWARD_FIVESCRAP\"]/choice/event/choice/event/choice/event/choice/event/choice[1]/text"
 msgstr "Tue etwas an Bord des Schiffs."
 
 #: src-en/data/events_special_piracy.xml.append:10632
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$/dummyroot/FTL/event[@name=\"MERCENARY_TARGETS_REWARD_FIVESCRAP\"]/choice/event/choice/event/choice/event/choice/event/choice[2]/text"
 msgstr "Nichts tun."
@@ -11060,11 +11758,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:10654
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$/dummyroot/FTL/event[@name=\"MERCENARY_TARGETS_REWARD_ALLRESOURCES\"]/choice[1]/text"
 msgstr "Tue etwas an Bord des Schiffs."
 
 #: src-en/data/events_special_piracy.xml.append:10658
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$/dummyroot/FTL/event[@name=\"MERCENARY_TARGETS_REWARD_ALLRESOURCES\"]/choice[2]/text"
 msgstr "Nichts tun."
@@ -11085,11 +11785,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:10674
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$/dummyroot/FTL/event[@name=\"MERCENARY_TARGETS_REWARD_TWOWEAPON\"]/choice/event/choice[1]/text"
 msgstr "Tue etwas an Bord des Schiffs."
 
 #: src-en/data/events_special_piracy.xml.append:10678
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$/dummyroot/FTL/event[@name=\"MERCENARY_TARGETS_REWARD_TWOWEAPON\"]/choice/event/choice[2]/text"
 msgstr "Nichts tun."
@@ -11120,11 +11822,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:10699
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$/dummyroot/FTL/event[@name=\"MERCENARY_TARGETS_REWARD_THREEITEM\"]/choice/event/choice/event/choice[1]/text"
 msgstr "Tue etwas an Bord des Schiffs."
 
 #: src-en/data/events_special_piracy.xml.append:10703
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$/dummyroot/FTL/event[@name=\"MERCENARY_TARGETS_REWARD_THREEITEM\"]/choice/event/choice/event/choice[2]/text"
 msgstr "Nichts tun."
@@ -11135,11 +11839,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:10719
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$/dummyroot/FTL/event[@name=\"MERCENARY_TARGETS_REWARD_SPECIALAUGMENT\"]/choice[1]/text"
 msgstr "Tue etwas an Bord des Schiffs."
 
 #: src-en/data/events_special_piracy.xml.append:10723
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$/dummyroot/FTL/event[@name=\"MERCENARY_TARGETS_REWARD_SPECIALAUGMENT\"]/choice[2]/text"
 msgstr "Nichts tun."
@@ -11150,11 +11856,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:10733
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$/dummyroot/FTL/event[@name=\"MERCENARY_TARGETS_REWARD_AETHERWEAPON\"]/choice[1]/text"
 msgstr "Tue etwas an Bord des Schiffs."
 
 #: src-en/data/events_special_piracy.xml.append:10737
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$/dummyroot/FTL/event[@name=\"MERCENARY_TARGETS_REWARD_AETHERWEAPON\"]/choice[2]/text"
 msgstr "Nichts tun."
@@ -11165,11 +11873,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:10747
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$/dummyroot/FTL/event[@name=\"MERCENARY_TARGETS_REWARD_AETHERDRONE\"]/choice[1]/text"
 msgstr "Tue etwas an Bord des Schiffs."
 
 #: src-en/data/events_special_piracy.xml.append:10751
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$/dummyroot/FTL/event[@name=\"MERCENARY_TARGETS_REWARD_AETHERDRONE\"]/choice[2]/text"
 msgstr "Nichts tun."
@@ -11210,11 +11920,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:10775
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"MERCENARY_TARGETS_REWARD_FOURSTANDARD\"]/choice/event/choice/event/choice/event/choice[1]/text"
 msgstr "Tue etwas an Bord des Schiffs."
 
 #: src-en/data/events_special_piracy.xml.append:10779
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"MERCENARY_TARGETS_REWARD_FOURSTANDARD\"]/choice/event/choice/event/choice/event/choice[2]/text"
 msgstr "Nichts tun."
@@ -11235,11 +11947,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:10802
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$/dummyroot/FTL/event[@name=\"MERCENARY_TARGETS_REWARD_TWOSPECIALAUGMENT\"]/choice/event/choice[1]/text"
 msgstr "Tue etwas an Bord des Schiffs."
 
 #: src-en/data/events_special_piracy.xml.append:10806
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$/dummyroot/FTL/event[@name=\"MERCENARY_TARGETS_REWARD_TWOSPECIALAUGMENT\"]/choice/event/choice[2]/text"
 msgstr "Nichts tun."
@@ -11250,11 +11964,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:10819
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$/dummyroot/FTL/event[@name=\"MERCENARY_TARGETS_REWARD_BIGSCRAP\"]/choice[1]/text"
 msgstr "Tue etwas an Bord des Schiffs."
 
 #: src-en/data/events_special_piracy.xml.append:10823
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$/dummyroot/FTL/event[@name=\"MERCENARY_TARGETS_REWARD_BIGSCRAP\"]/choice[2]/text"
 msgstr "Nichts tun."
@@ -11315,11 +12031,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:10857
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$/dummyroot/FTL/event[@name=\"MERCENARY_TARGETS_REWARD_SIXSTANDARD\"]/choice/event/choice/event/choice/event/choice/event/choice/event/choice[1]/text"
 msgstr "Tue etwas an Bord des Schiffs."
 
 #: src-en/data/events_special_piracy.xml.append:10861
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$/dummyroot/FTL/event[@name=\"MERCENARY_TARGETS_REWARD_SIXSTANDARD\"]/choice/event/choice/event/choice/event/choice/event/choice/event/choice[2]/text"
 msgstr "Nichts tun."
@@ -11330,11 +12048,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:10885
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$/dummyroot/FTL/event[@name=\"MERCENARY_TARGETS_REWARD_AETHERGOODS\"]/choice[1]/text"
 msgstr "Tue etwas an Bord des Schiffs."
 
 #: src-en/data/events_special_piracy.xml.append:10889
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$/dummyroot/FTL/event[@name=\"MERCENARY_TARGETS_REWARD_AETHERGOODS\"]/choice[2]/text"
 msgstr "Nichts tun."
@@ -11345,6 +12065,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:10897
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$/dummyroot/FTL/event[@name=\"MERCENARY_TARGETS_REWARD_SYSTEMS\"]/choice[@req=\"shields\"]/text"
 msgstr "Schilde"
@@ -11355,6 +12076,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:10904
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$/dummyroot/FTL/event[@name=\"MERCENARY_TARGETS_REWARD_SYSTEMS\"]/choice[@req=\"weapons\"]/text"
 msgstr "Waffen."
@@ -11365,6 +12087,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:10911
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$/dummyroot/FTL/event[@name=\"MERCENARY_TARGETS_REWARD_SYSTEMS\"]/choice[@req=\"engines\"]/text"
 msgstr "Antrieb"
@@ -11400,11 +12123,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:10937
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$/dummyroot/FTL/event[@name=\"MERCENARY_TARGETS_REWARD_RENEGADE\"]/choice[1]/text"
 msgstr "Tue etwas an Bord des Schiffs."
 
 #: src-en/data/events_special_piracy.xml.append:10941
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$/dummyroot/FTL/event[@name=\"MERCENARY_TARGETS_REWARD_RENEGADE\"]/choice[2]/text"
 msgstr "Nichts tun."
@@ -11415,11 +12140,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:10950
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$/dummyroot/FTL/event[@name=\"MERCENARY_TARGETS_REWARD_SUPERAUGMENT\"]/choice[1]/text"
 msgstr "Tue etwas an Bord des Schiffs."
 
 #: src-en/data/events_special_piracy.xml.append:10954
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$/dummyroot/FTL/event[@name=\"MERCENARY_TARGETS_REWARD_SUPERAUGMENT\"]/choice[2]/text"
 msgstr "Nichts tun."
@@ -11445,11 +12172,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:10975
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"MERCENARY_TARGETS_REWARD_ROYALWEAPON\"]/choice[1]/text"
 msgstr "Tue etwas an Bord des Schiffs."
 
 #: src-en/data/events_special_piracy.xml.append:10979
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"MERCENARY_TARGETS_REWARD_ROYALWEAPON\"]/choice[2]/text"
 msgstr "Nichts tun."
@@ -11460,11 +12189,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_piracy.xml.append:10988
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"MERCENARY_TARGETS_REWARD_ROYALDRONE\"]/choice[1]/text"
 msgstr "Tue etwas an Bord des Schiffs."
 
 #: src-en/data/events_special_piracy.xml.append:10992
+#, fuzzy
 msgid ""
 "data/events_special_piracy.xml.append$//event[@name=\"MERCENARY_TARGETS_REWARD_ROYALDRONE\"]/choice[2]/text"
 msgstr "Nichts tun."
