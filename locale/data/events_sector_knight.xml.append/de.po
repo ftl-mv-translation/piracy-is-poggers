@@ -1,17 +1,18 @@
 #
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2025-06-05 07:48+0000\n"
-"Last-Translator: Anonymous <noreply@weblate.org>\n"
+"PO-Revision-Date: 2026-12-07 16:18+0000\n"
+"Last-Translator: Weblate Admin <arb@hyperq.be>\n"
 "Language-Team: German <https://weblate.hyperq.be/projects/piracy-is-poggers/dataevents_sector_knightxmlappend/de/>\n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.11.4\n"
+"X-Generator: Weblate 2026.12.1\n"
 
 #: src-en/data/events_sector_knight.xml.append:6
+#, fuzzy
 msgid ""
 "data/events_sector_knight.xml.append$//mod:findName[@name=\"NEBULA_KNIGHT_SMUGGLER\"]/mod:findWithChildLike/mod:selector"
 msgstr "Rufe sie, vielleicht können wir etwas Schmuggelwahre von ihnen kaufen."
@@ -22,30 +23,35 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_sector_knight.xml.append:12
+#, fuzzy
 msgid ""
 "data/events_sector_knight.xml.append$//mod:findName[@name=\"NEBULA_KNIGHT_SMUGGLER\"]/mod:findWithChildLike/mod:findLike/mod:findWithChildLike[1]/mod:findLike/mod-"
 "append:choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_sector_knight.xml.append:21
+#, fuzzy
 msgid ""
 "data/events_sector_knight.xml.append$//mod:findName[@name=\"NEBULA_KNIGHT_SMUGGLER\"]/mod:findWithChildLike/mod:findLike/mod:findLike[1]/mod:findLike/mod-"
 "append:choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_sector_knight.xml.append:30
+#, fuzzy
 msgid ""
 "data/events_sector_knight.xml.append$//mod:findName[@name=\"NEBULA_KNIGHT_SMUGGLER\"]/mod:findWithChildLike/mod:findLike/mod:findLike[2]/mod:findLike/mod-"
 "append:choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_sector_knight.xml.append:39
+#, fuzzy
 msgid ""
 "data/events_sector_knight.xml.append$//mod:findName[@name=\"NEBULA_KNIGHT_SMUGGLER\"]/mod:findWithChildLike/mod:findLike/mod:findLike[3]/mod:findLike/mod-"
 "append:choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_sector_knight.xml.append:45
+#, fuzzy
 msgid ""
 "data/events_sector_knight.xml.append$//mod:findName[@name=\"NEBULA_KNIGHT_SMUGGLER\"]/mod:findWithChildLike/mod:findLike/mod:findWithChildLike[2]/mod:selector"
 msgstr "Ablehnen."
@@ -75,12 +81,14 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_sector_knight.xml.append:61
+#, fuzzy
 msgid ""
 "data/events_sector_knight.xml.append$//mod:findName[@name=\"NEBULA_KNIGHT_SMUGGLER\"]/mod:findWithChildLike/mod:findLike/mod-"
 "append:choice[1]/event/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_sector_knight.xml.append:67
+#, fuzzy
 msgid ""
 "data/events_sector_knight.xml.append$//mod:findName[@name=\"NEBULA_KNIGHT_SMUGGLER\"]/mod:findWithChildLike/mod:findLike/mod-"
 "append:choice[1]/event/choice[2]/text"
@@ -111,6 +119,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_sector_knight.xml.append:86
+#, fuzzy
 msgid ""
 "data/events_sector_knight.xml.append$//mod:findName[@name=\"NEBULA_KNIGHT_SMUGGLER\"]/mod:findWithChildLike/mod:findLike/mod-"
 "append:choice[2]/event/choice[1]/event/choice/text"
@@ -133,6 +142,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_sector_knight.xml.append:122
+#, fuzzy
 msgid ""
 "data/events_sector_knight.xml.append$//mod:findName[@name=\"KNIGHT_SMUGGLER_ATTACK\"]/mod:findWithChildLike/mod:findWithChildLike[1]/mod:findLike/mod-"
 "append:choice/text"
