@@ -1,15 +1,15 @@
 #
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2025-06-05 07:49+0000\n"
-"Last-Translator: Anonymous <noreply@weblate.org>\n"
+"PO-Revision-Date: 2026-12-07 16:17+0000\n"
+"Last-Translator: Weblate Admin <arb@hyperq.be>\n"
 "Language-Team: German <https://weblate.hyperq.be/projects/piracy-is-poggers/dataevents_special_standardxmlappend/de/>\n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.11.4\n"
+"X-Generator: Weblate 2026.12.1\n"
 
 #: src-en/data/events_special_standard.xml.append:13
 msgid ""
@@ -47,6 +47,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_standard.xml.append:60
+#, fuzzy
 msgid ""
 "data/events_special_standard.xml.append$//mod:findName[@name=\"STOREEVENT_PIRATE_AWKWARD\"]/mod:findWithChildLike/mod:selector"
 msgstr "Greife die Piraten an!"
@@ -57,6 +58,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_standard.xml.append:75
+#, fuzzy
 msgid ""
 "data/events_special_standard.xml.append$//mod:findName[@name=\"STOREEVENT_PIRATE_REFUELING_LIST\"]/mod:findWithChildLike/mod:findWithChildLike/mod:selector"
 msgstr "Treibstoff stehlen."
@@ -79,6 +81,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_standard.xml.append:102
+#, fuzzy
 msgid ""
 "data/events_special_standard.xml.append$//mod:findName[@name=\"STOREEVENT_PIRATE_SECURITY\"]/mod:findWithChildLike[1]/mod:findLike/mod-"
 "append:choice[1]/event/choice[1]/text"
@@ -91,12 +94,14 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_standard.xml.append:110
+#, fuzzy
 msgid ""
 "data/events_special_standard.xml.append$//mod:findName[@name=\"STOREEVENT_PIRATE_SECURITY\"]/mod:findWithChildLike[1]/mod:findLike/mod-"
 "append:choice[1]/event/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_standard.xml.append:116
+#, fuzzy
 msgid ""
 "data/events_special_standard.xml.append$//mod:findName[@name=\"STOREEVENT_PIRATE_SECURITY\"]/mod:findWithChildLike[1]/mod:findLike/mod-"
 "append:choice[1]/event/choice[2]/text"
@@ -109,12 +114,14 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_standard.xml.append:124
+#, fuzzy
 msgid ""
 "data/events_special_standard.xml.append$//mod:findName[@name=\"STOREEVENT_PIRATE_SECURITY\"]/mod:findWithChildLike[1]/mod:findLike/mod-"
 "append:choice[1]/event/choice[2]/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_standard.xml.append:130
+#, fuzzy
 msgid ""
 "data/events_special_standard.xml.append$//mod:findName[@name=\"STOREEVENT_PIRATE_SECURITY\"]/mod:findWithChildLike[1]/mod:findLike/mod-"
 "append:choice[1]/event/choice[3]/text"
@@ -127,6 +134,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_standard.xml.append:138
+#, fuzzy
 msgid ""
 "data/events_special_standard.xml.append$//mod:findName[@name=\"STOREEVENT_PIRATE_SECURITY\"]/mod:findWithChildLike[1]/mod:findLike/mod-"
 "append:choice[1]/event/choice[3]/event/choice/text"
@@ -145,6 +153,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_standard.xml.append:152
+#, fuzzy
 msgid ""
 "data/events_special_standard.xml.append$//mod:findName[@name=\"STOREEVENT_PIRATE_SECURITY\"]/mod:findWithChildLike[1]/mod:findLike/mod-"
 "append:choice[1]/event/choice[4]/event/choice/text"
@@ -157,18 +166,21 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_standard.xml.append:164
+#, fuzzy
 msgid ""
 "data/events_special_standard.xml.append$//mod:findName[@name=\"STOREEVENT_PIRATE_SECURITY\"]/mod:findWithChildLike[1]/mod:findLike/mod-"
 "append:choice[2]/text"
 msgstr "Tue etwas an Bord des Schiffs."
 
 #: src-en/data/events_special_standard.xml.append:168
+#, fuzzy
 msgid ""
 "data/events_special_standard.xml.append$//mod:findName[@name=\"STOREEVENT_PIRATE_SECURITY\"]/mod:findWithChildLike[1]/mod:findLike/mod-"
 "append:choice[3]/text"
 msgstr "Nichts tun."
 
 #: src-en/data/events_special_standard.xml.append:182
+#, fuzzy
 msgid ""
 "data/events_special_standard.xml.append$//mod:findName[@name=\"STOREEVENT_PIRATE_SECURITY\"]/mod:findLike/mod:findLike/mod-"
 "append:choice/text"
@@ -180,6 +192,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_standard.xml.append:201
+#, fuzzy
 msgid ""
 "data/events_special_standard.xml.append$//mod:findName[@name=\"TONY_HQ_ANGEL\"]/mod:findWithChildLike/mod:selector"
 msgstr "Nö."
@@ -230,11 +243,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_standard.xml.append:247
+#, fuzzy
 msgid ""
 "data/events_special_standard.xml.append$//event[@name=\"STOREEVENT_PIRATE_SERVICES\"]/choice[2]/event/choice[1]/text"
 msgstr "Tue etwas an Bord des Schiffs."
 
 #: src-en/data/events_special_standard.xml.append:251
+#, fuzzy
 msgid ""
 "data/events_special_standard.xml.append$//event[@name=\"STOREEVENT_PIRATE_SERVICES\"]/choice[2]/event/choice[2]/text"
 msgstr "Nichts tun."
